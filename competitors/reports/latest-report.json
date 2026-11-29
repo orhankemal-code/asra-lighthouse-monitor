@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T15:25:46.176Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T15:27:24.134Z",
   "totalSites": 6,
   "changedSites": 3,
   "failedSites": 0,
@@ -114,15 +114,18 @@
       "percentCampaigns": [
         "%5",
         "%6",
+        "%7",
         "%14",
         "%17",
         "%10",
-        "%9"
+        "%15",
+        "%9",
+        "%20"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/diamond-friday-son-3-gun-750x750_mobile_ana_banner.jpg?v=3",
-          "alt": "12-30 Kasım Diamond Friday - Son 3 Gün",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/diamond-friday-yar%C4%B1n-son-gun-750x750_mobile_ana_banner.jpg?v=3",
+          "alt": "12-30 Kasım Diamond Friday - Yarın Son Gün",
           "title": ""
         },
         {
@@ -166,7 +169,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %14, %17, %10, %9.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %7, %14, %17, %10, %15, %9, %20.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -202,12 +205,11 @@
       "percentCampaigns": [
         "%6",
         "%5",
-        "%13",
-        "%12",
-        "%7",
-        "%10",
+        "%9",
         "%32",
-        "%9"
+        "%12",
+        "%8",
+        "%7"
       ],
       "bannerImages": [
         {
@@ -216,7 +218,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/son-3-gun-mobile-27.11.26.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/yarin-son-gun-mobile-27.11.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -256,7 +258,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %13, %12, %7, %10, %32, %9.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %9, %32, %12, %8, %7.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -363,13 +365,12 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%13",
         "%100",
         "%10"
       ],
       "bannerImages": [
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/1920x650-black-friday-son3-g%C3%BCn-kampanya-banner-desk-dd.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/banner-indirim-desk-kampanya-kiymetini-bilenlere-esra-erol-firsat.jpg",
           "alt": "D Diamond Kasım Fırsatları",
           "title": ""
         },
@@ -414,7 +415,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %13, %100, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -496,6 +497,6 @@
   ],
   "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
   "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %6, %14); Blue Diamond (%6, %5, %13); D Diamond (%50, %13, %100); Ariş Pırlanta (%5).",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %6, %7); Blue Diamond (%6, %5, %9); D Diamond (%50, %100, %10); Ariş Pırlanta (%5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
