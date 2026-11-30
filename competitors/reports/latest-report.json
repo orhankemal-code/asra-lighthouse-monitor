@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T15:27:24.134Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T18:59:29.515Z",
   "totalSites": 6,
-  "changedSites": 3,
+  "changedSites": 4,
   "failedSites": 0,
   "sites": [
     {
@@ -113,19 +113,22 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%6",
         "%7",
         "%14",
-        "%17",
+        "%8",
         "%10",
-        "%15",
         "%9",
-        "%20"
+        "%6"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/diamond-friday-yar%C4%B1n-son-gun-750x750_mobile_ana_banner.jpg?v=3",
-          "alt": "12-30 Kasım Diamond Friday - Yarın Son Gün",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/diamond-friday-son-g%C3%BCn-750x750_mobile_ana_banner.jpg?v=3",
+          "alt": "12-30 Kasım Diamond Friday - Son Gün",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/lotus-tektas-30-11-2026-750x750_mobile_ana_banner.jpg?v=3",
+          "alt": "Lotus Tektaş Pırlanta Yüzükler",
           "title": ""
         },
         {
@@ -157,11 +160,6 @@
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-kesim-pirlanta-yuzukler-mobile-750x750.jpg",
           "alt": "ZEN | Oval Pırlanta Yüzük",
           "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/img/home-banner-alt-v3.jpg",
-          "alt": "Parmakta kaç karat nasıl görünür?",
-          "title": ""
         }
       ],
       "hasPrevious": true,
@@ -169,7 +167,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %7, %14, %17, %10, %15, %9, %20.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %7, %14, %8, %10, %9, %6.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -203,13 +201,11 @@
         "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder."
       ],
       "percentCampaigns": [
-        "%6",
         "%5",
-        "%9",
-        "%32",
-        "%12",
+        "%6",
         "%8",
-        "%7"
+        "%7",
+        "%12"
       ],
       "bannerImages": [
         {
@@ -218,7 +214,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/yarin-son-gun-mobile-27.11.26.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/son-gun-mobile-27.11.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -258,7 +254,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %9, %32, %12, %8, %7.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %8, %7, %12.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -270,6 +266,9 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Damla kesimde tercih edilen boy/en oranı 1,50 ile 1,75 arasındadır, sivri uç V tırnak ya da çerçeve montürle korunur ve damla tektaş yüzük geleneksel olarak sivri ucu parmak ucuna bakacak şekilde takılır.",
+        "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler.",
+        "Devamını Oku 30.11.2026 Erkek Altın Kolye Nasıl Seçilir?",
         "Zincir Modelleri, Uzunluk ve Uçlar Erkek altın kolye; ayar, zincir modeli, uzunluk, kalınlık ve uç olmak üzere beş ölçüte bakılarak seçilir.",
         "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir.",
         "Devamını Oku 27.11.2026 Markiz Kesim Yüzük Nedir?",
@@ -331,10 +330,14 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "Damla kesimde tercih edilen boy/en oranı 1,50 ile 1,75 arasındadır, sivri uç V tırnak ya da çerçeve montürle korunur ve damla tektaş yüzük geleneksel olarak sivri ucu parmak ucuna bakacak şekilde takılır.",
+        "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler.",
+        "Devamını Oku 30.11.2026 Erkek Altın Kolye Nasıl Seçilir?"
+      ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -365,12 +368,12 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%100",
-        "%10"
+        "%10",
+        "%100"
       ],
       "bannerImages": [
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/banner-indirim-desk-kampanya-kiymetini-bilenlere-esra-erol-firsat.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/1920x650-banner-desk-kampanya-indirim-firsat-black-friday-son-g%C3%BCn.jpg",
           "alt": "D Diamond Kasım Fırsatları",
           "title": ""
         },
@@ -415,7 +418,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %10, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -495,8 +498,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %6, %7); Blue Diamond (%6, %5, %9); D Diamond (%50, %100, %10); Ariş Pırlanta (%5).",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Zen Pırlanta, Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %7, %14); Blue Diamond (%5, %6, %8); D Diamond (%50, %10, %100); Ariş Pırlanta (%5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
