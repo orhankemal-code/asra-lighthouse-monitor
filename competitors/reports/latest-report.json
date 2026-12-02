@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T18:59:29.515Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T02:05:56.001Z",
   "totalSites": 6,
   "changedSites": 4,
   "failedSites": 0,
@@ -113,19 +113,12 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%7",
-        "%14",
+        "%17",
         "%8",
         "%10",
-        "%9",
-        "%6"
+        "%26"
       ],
       "bannerImages": [
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/diamond-friday-son-g%C3%BCn-750x750_mobile_ana_banner.jpg?v=3",
-          "alt": "12-30 Kasım Diamond Friday - Son Gün",
-          "title": ""
-        },
         {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/lotus-tektas-30-11-2026-750x750_mobile_ana_banner.jpg?v=3",
           "alt": "Lotus Tektaş Pırlanta Yüzükler",
@@ -137,18 +130,13 @@
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/kasim-set-01-11-2026-750x750_mobile_ana_banner.jpg?v=3",
-          "alt": "Set Kampanyası - Kasım",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/set-kampanyasi-aralik-750x750_mobile_ana_banner.jpg?v=3",
+          "alt": "Set Kampanyası - Aralık",
           "title": ""
         },
         {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/evet-dedim-20-11-2026-750x750_mobile_ana_banner.jpg?v=3",
           "alt": "Evet Dedim Kalbi - AnaBanner",
-          "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/df-tektas-750x750_mobile_ana_banner-alt.jpg",
-          "alt": "Tektaş Pırlanta Yüzük Fırsatları Fiyatlı - Kasım",
           "title": ""
         },
         {
@@ -160,6 +148,16 @@
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-kesim-pirlanta-yuzukler-mobile-750x750.jpg",
           "alt": "ZEN | Oval Pırlanta Yüzük",
           "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/img/home-banner-alt-v3.jpg",
+          "alt": "Parmakta kaç karat nasıl görünür?",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/img/home-banner-alt-v1.jpg",
+          "alt": "Ürünümün Garanti Kaydını Nasıl Yapabilirim?",
+          "title": ""
         }
       ],
       "hasPrevious": true,
@@ -167,7 +165,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %7, %14, %8, %10, %9, %6.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %17, %8, %10, %26.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -179,11 +177,10 @@
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
       "campaignTexts": [
-        "Blue Friday Muhteşem Kasım Fırsatları!",
         "Tasarım Pırlanta Kolye HEDİYE!",
         "Online Özel Ücretsiz ve Sigortalı Kargo Tüm Pırlanta Yüzükler Işıklı Yüzük Kutusunda!",
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
-        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Blue Friday Muhteşem Kasım Fırsatları!",
+        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Tasarım Pırlanta Kolye HEDİYE!",
         "ÜYE OL Hızlıca üye olarak ilk siparişinize özel 2.500 TL indirim çekine sahip olabilirsiniz.",
         "Günlük kullanım için gerçekten ideal bir model Tektaş yüzüğü aldığımda gözlerindeki mutluluğu görmek her şeye değerdi.",
         "Sade, şık ve anlam yüklü bir yüzük.",
@@ -198,29 +195,20 @@
         "Pırlantalar, duygusal bağları güçlendirir ve unutulmaz anılar yaratır.",
         "Kadınların hayallerini süsleyen, zarafetin ve lüksün sembolü olan pırlantaları özgün tasarımlarıyla sizlere sunan Blue Diamond ise bu sembolik değeri benimseyerek, mücevher dünyasında öncü bir rol oynamaktadır.",
         "Evlilik teklifleri, özel kutlamalar veya önemli anılar için seçilen pırlanta yüzükler, aşkın ve bağlılığın sembolüdür.",
-        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder."
+        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder.",
+        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
         "%5",
-        "%6",
+        "%32",
         "%8",
-        "%7",
+        "%6",
         "%12"
       ],
       "bannerImages": [
         {
           "src": "https://img.bluediamond.com.tr/img/yenilogo.png",
           "alt": "Blue Diamond",
-          "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/son-gun-mobile-27.11.26.jpg",
-          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
-          "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/oval-tektas-pirlanta-firsatlari-mobile-13.11.26.jpg",
-          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
         {
@@ -234,7 +222,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/hediye-mobile-blue-friday-19.11.2026.jpg?v1",
+          "src": "https://img.bluediamond.com.tr/anasayfa/tasarim-pirlanta-kolye-hediye-mobile-01.10.2026.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
         },
@@ -247,14 +235,27 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/erkek-mobile-20.09.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/erkek-yuzukler-mobile-12.06.2026.jpg?v1",
+          "alt": "Blue Diamond",
+          "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/hizli-kargo-mobile-19.09.26.jpg?v1",
+          "alt": "Blue Diamond",
+          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %8, %7, %12.",
+      "newCampaignTexts": [
+        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Tasarım Pırlanta Kolye HEDİYE!",
+        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %32, %8, %6, %12.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -289,13 +290,8 @@
       "percentCampaigns": [],
       "bannerImages": [
         {
-          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/ik-1520x575-p-tr-115.jpg?282",
-          "alt": "Işıltılı Kasım 13.11.2026 Kaçırılmayacak Fırsatlar Pırlanta",
-          "title": ""
-        },
-        {
-          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/ik-1520x575-a-tr-114.jpg?282",
-          "alt": "Işıltılı Kasım 13.11.2026 Kaçırılmayacak Fırsatlar Altın",
+          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/1520x575-p-tr-107.jpg?282",
+          "alt": "03.09.2026 kamp",
           "title": ""
         },
         {
@@ -327,17 +323,18 @@
           "src": "https://www.lizaypirlanta.com/theme/standart/images/lazy_load_yukleniyor.gif",
           "alt": "Banner",
           "title": ""
+        },
+        {
+          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/512/450x600-yakut-tr-18.jpg?512",
+          "alt": "Banner",
+          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
-      "bannerChanged": false,
+      "campaignChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [
-        "Damla kesimde tercih edilen boy/en oranı 1,50 ile 1,75 arasındadır, sivri uç V tırnak ya da çerçeve montürle korunur ve damla tektaş yüzük geleneksel olarak sivri ucu parmak ucuna bakacak şekilde takılır.",
-        "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler.",
-        "Devamını Oku 30.11.2026 Erkek Altın Kolye Nasıl Seçilir?"
-      ],
+      "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -368,20 +365,10 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%10",
-        "%100"
+        "%100",
+        "%10"
       ],
       "bannerImages": [
-        {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/1920x650-banner-desk-kampanya-indirim-firsat-black-friday-son-g%C3%BCn.jpg",
-          "alt": "D Diamond Kasım Fırsatları",
-          "title": ""
-        },
-        {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/1920x650-vintage-koleksiyonu-indirim-first-banner-desk-dd.jpg",
-          "alt": "D Diamond Kasım Fırsatları!",
-          "title": ""
-        },
         {
           "src": "https://img-ddiamond.mncdn.com/anasayfa/son-90-g%C3%BCn%C3%BCn-en-d%C3%BCs%C3%BCk-fiyat%C4%B1-tektas-kampanya.jpg",
           "alt": "Tektaş Pırlanta Yüzük Özel Fiyatlarıyla!",
@@ -411,6 +398,16 @@
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-g%C3%BCncel-indirim-firsat.jpg",
           "alt": "Tasarım Pırlanta Kolyeler",
           "title": ""
+        },
+        {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-mobil-banner-indirim-firsat-esra-erol-dd-.jpg",
+          "alt": "Oval Tektaş Pırlanta Yüzükler",
+          "title": ""
+        },
+        {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-indirim-g%C3%BCncel-banner-firsat-dd-esra-erol.jpg",
+          "alt": "Lotus Pırlanta Koleksiyonu",
+          "title": ""
         }
       ],
       "hasPrevious": true,
@@ -418,7 +415,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %10, %100.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -500,6 +497,6 @@
   ],
   "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
   "actionOne": "Zen Pırlanta, Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %7, %14); Blue Diamond (%5, %6, %8); D Diamond (%50, %10, %100); Ariş Pırlanta (%5).",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %17, %8); Blue Diamond (%5, %32, %8); D Diamond (%50, %100, %10); Ariş Pırlanta (%5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
