@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T06:59:53.878Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T14:41:05.898Z",
   "totalSites": 6,
-  "changedSites": 5,
+  "changedSites": 4,
   "failedSites": 0,
   "sites": [
     {
@@ -114,11 +114,13 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
+        "%8",
         "%14",
         "%17",
+        "%50",
+        "%13",
         "%7",
-        "%8"
+        "%12"
       ],
       "bannerImages": [
         {
@@ -142,12 +144,12 @@
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektas-pirlanta-yuzukler-mobile-15.10-750x750.jpg",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektaslar-mobile-04.12.26.jpg",
           "alt": "Tasarım Tektaş Pırlanta Yüzükler",
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-kesim-pirlanta-yuzukler-mobile-750x750.jpg",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-pirlanta-mobile-04.12.26.jpg",
           "alt": "ZEN | Oval Pırlanta Yüzük",
           "title": ""
         },
@@ -167,7 +169,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %14, %17, %7, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %14, %17, %50, %13, %7, %12.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -179,10 +181,11 @@
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
       "campaignTexts": [
+        "Muhteşem Yılbaşı Fırsatları!",
         "Tasarım Pırlanta Kolye HEDİYE!",
         "Online Özel Ücretsiz ve Sigortalı Kargo Tüm Pırlanta Yüzükler Işıklı Yüzük Kutusunda!",
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
-        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Tasarım Pırlanta Kolye HEDİYE!",
+        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!",
         "ÜYE OL Hızlıca üye olarak ilk siparişinize özel 2.500 TL indirim çekine sahip olabilirsiniz.",
         "Günlük kullanım için gerçekten ideal bir model Tektaş yüzüğü aldığımda gözlerindeki mutluluğu görmek her şeye değerdi.",
         "Sade, şık ve anlam yüklü bir yüzük.",
@@ -197,21 +200,28 @@
         "Pırlantalar, duygusal bağları güçlendirir ve unutulmaz anılar yaratır.",
         "Kadınların hayallerini süsleyen, zarafetin ve lüksün sembolü olan pırlantaları özgün tasarımlarıyla sizlere sunan Blue Diamond ise bu sembolik değeri benimseyerek, mücevher dünyasında öncü bir rol oynamaktadır.",
         "Evlilik teklifleri, özel kutlamalar veya önemli anılar için seçilen pırlanta yüzükler, aşkın ve bağlılığın sembolüdür.",
-        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder.",
-        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
+        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder."
       ],
       "percentCampaigns": [
-        "%5",
-        "%8",
         "%6",
-        "%10",
+        "%5",
+        "%9",
+        "%8",
         "%7",
-        "%12"
+        "%15",
+        "%12",
+        "%19",
+        "%10"
       ],
       "bannerImages": [
         {
           "src": "https://img.bluediamond.com.tr/img/yenilogo.png",
           "alt": "Blue Diamond",
+          "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-yibasi-firsatlari-mobile-03.12.26.jpg",
+          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
         {
@@ -243,19 +253,17 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/erkek-yuzukler-mobile-12.06.2026.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/hizli-kargo-mobile-19.09.26.jpg?v1",
-          "alt": "Blue Diamond",
-          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
+      "campaignChanged": true,
+      "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %8, %6, %10, %7, %12.",
+      "newCampaignTexts": [
+        "Muhteşem Yılbaşı Fırsatları!",
+        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!"
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %9, %8, %7, %15, %12, %19, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -267,6 +275,7 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Devamını Oku 04.12.2026 Elmas Yüzük Modelleri ve Elmas Pırlanta Farkı: Hangisi Seçilmeli?",
         "Elmas yüzük ile pırlanta yüzük aynı taştan yapılır; aradaki fark taşın nasıl kesildiğidir.",
         "Pırlanta, ışığı en çok yansıtacak şekilde kesilmiş elmastır; kuyumcuda \"elmas\" adıyla satılan taşlar ise daha sade kesilmiş, daha yumuşak ışıltılı elmaslardır.",
         "Göz alıcı bir parlaklık isteniyorsa pırlanta yüzük, nostaljik ve sakin bir ışıltı isteniyorsa elmas yüzük seçilir.",
@@ -285,8 +294,7 @@
         "Y kolyenin çizgisi aşağı doğru indiği için yakanın da aşağı doğru açılması, kolye ile kıyafetin aynı yönde durmasını sağlar.",
         "Devamını Oku 23.11.2026 Üçtaş Pırlanta Yüzük: Anlamı ve Model Önerileri Bazı yüzükler tek bir anı anlatır.",
         "Üçtaş pırlanta yüzük ise bir hikâyenin tamamını.",
-        "Yan yana dizilmiş üç pırlanta, ilk bakışta yalnızca zarif ve dengeli bir tasarım gibi görünür.",
-        "Devamını Oku 06.11.2026 Siyah Pırlanta Nedir?"
+        "Yan yana dizilmiş üç pırlanta, ilk bakışta yalnızca zarif ve dengeli bir tasarım gibi görünür."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -333,13 +341,10 @@
       ],
       "hasPrevious": true,
       "campaignChanged": true,
-      "bannerChanged": true,
+      "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [
-        "Elmas yüzük ile pırlanta yüzük aynı taştan yapılır; aradaki fark taşın nasıl kesildiğidir.",
-        "Pırlanta, ışığı en çok yansıtacak şekilde kesilmiş elmastır; kuyumcuda \"elmas\" adıyla satılan taşlar ise daha sade kesilmiş, daha yumuşak ışıltılı elmaslardır.",
-        "Göz alıcı bir parlaklık isteniyorsa pırlanta yüzük, nostaljik ve sakin bir ışıltı isteniyorsa elmas yüzük seçilir.",
-        "Devamını Oku 02.12.2026 Damla Kesim Tektaş Yüzük Seçme Rehberi: Oran, Montür ve Takma Yönü Damla kesim tektaş yüzük üç ölçüte bakılarak seçilir: taşın boy/en oranı, sivri ucu koruyan montür ve yüzüğün takma yönü."
+        "Devamını Oku 04.12.2026 Elmas Yüzük Modelleri ve Elmas Pırlanta Farkı: Hangisi Seçilmeli?"
       ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -418,7 +423,7 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -434,8 +439,6 @@
       "campaignTexts": [
         "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
         "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Sigortalı Ücretsiz Kargo!",
-        "Kategoriler Ürünler Popüler Aramalar Tektaş Yüzük Pırlanta Kolye Beştaş Yüzük Ara Hesabım Giriş yapın Merhaba!",
         "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
         "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
         "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
@@ -447,6 +450,7 @@
         "© 2024 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
       ],
       "percentCampaigns": [
+        "%15",
         "%5"
       ],
       "bannerImages": [
@@ -495,15 +499,13 @@
       "campaignChanged": true,
       "bannerChanged": false,
       "pageChanged": true,
-      "newCampaignTexts": [
-        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da."
-      ],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5.",
+      "newCampaignTexts": [],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 5 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Zen Pırlanta, Lizay Pırlanta, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %8, %6); D Diamond (%50, %100); Ariş Pırlanta (%5).",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Zen Pırlanta, Blue Diamond, Lizay Pırlanta, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %9); D Diamond (%50, %100); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
