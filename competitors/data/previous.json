@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T06:59:53.707Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T14:41:05.772Z",
   "results": [
     {
       "name": "Asra Pırlanta",
       "url": "https://www.asrapirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:45.165Z",
+      "scannedAt": "2026-12-04T14:40:56.927Z",
       "title": "Asra | Zarif Pırlanta ve Altın Takı Koleksiyonları",
       "description": "Asra’da modern ve zamansız pırlanta ile altın takı koleksiyonlarını inceleyin. Özgün tasarımlar ve güvenli alışveriş avantajları sizi bekliyor.",
       "h1": "Asra Pırlanta | Eşsiz Pırlanta Modelleri ve Özel Fiyatlar",
@@ -78,7 +78,7 @@
       "name": "Zen Pırlanta",
       "url": "https://www.zenpirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:46.463Z",
+      "scannedAt": "2026-12-04T14:40:58.593Z",
       "title": "ZEN Pırlanta - Yeni Sezon Pırlanta Modelleri Online Mağazada!",
       "description": "En yeni pırlanta modellerini, yeni sezon pırlanta mücevher kataloglarımızı görüntüleyin! ZEN Pırlanta online mağazasını ziyaret edin!",
       "h1": "ZEN Pırlanta",
@@ -107,11 +107,13 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
+        "%8",
         "%14",
         "%17",
+        "%50",
+        "%13",
         "%7",
-        "%8"
+        "%12"
       ],
       "bannerImages": [
         {
@@ -135,12 +137,12 @@
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektas-pirlanta-yuzukler-mobile-15.10-750x750.jpg",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektaslar-mobile-04.12.26.jpg",
           "alt": "Tasarım Tektaş Pırlanta Yüzükler",
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-kesim-pirlanta-yuzukler-mobile-750x750.jpg",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-pirlanta-mobile-04.12.26.jpg",
           "alt": "ZEN | Oval Pırlanta Yüzük",
           "title": ""
         },
@@ -156,22 +158,23 @@
         }
       ],
       "campaignHash": "56b9c2058e1387acc16abb8b0935ce1adee188f08042a739405edf9ccaf33b31",
-      "bannerHash": "0540673a76275229eeadc47e61b51e5ee3f3d3bd91011fa4f9ecde913f8f26d8",
-      "pageHash": "bbbb6c1e3dab2de73b60a02de01c20ecb1131714f5fd95a346d710f8f6f6a867"
+      "bannerHash": "3e1d59061f1fad8b7b3f1f008d4e44a9de27cdcb1fc71132f89254fd6d693a25",
+      "pageHash": "cf515efef439886527c34ba55d32ff01f9c47d808d6e966191337b76d819e196"
     },
     {
       "name": "Blue Diamond",
       "url": "https://www.bluediamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:47.915Z",
+      "scannedAt": "2026-12-04T14:40:59.769Z",
       "title": "Blue Diamond - Yeni Sezon Pırlanta Modelleri Bluediamond'da!",
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
       "campaignTexts": [
+        "Muhteşem Yılbaşı Fırsatları!",
         "Tasarım Pırlanta Kolye HEDİYE!",
         "Online Özel Ücretsiz ve Sigortalı Kargo Tüm Pırlanta Yüzükler Işıklı Yüzük Kutusunda!",
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
-        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Tasarım Pırlanta Kolye HEDİYE!",
+        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!",
         "ÜYE OL Hızlıca üye olarak ilk siparişinize özel 2.500 TL indirim çekine sahip olabilirsiniz.",
         "Günlük kullanım için gerçekten ideal bir model Tektaş yüzüğü aldığımda gözlerindeki mutluluğu görmek her şeye değerdi.",
         "Sade, şık ve anlam yüklü bir yüzük.",
@@ -186,21 +189,28 @@
         "Pırlantalar, duygusal bağları güçlendirir ve unutulmaz anılar yaratır.",
         "Kadınların hayallerini süsleyen, zarafetin ve lüksün sembolü olan pırlantaları özgün tasarımlarıyla sizlere sunan Blue Diamond ise bu sembolik değeri benimseyerek, mücevher dünyasında öncü bir rol oynamaktadır.",
         "Evlilik teklifleri, özel kutlamalar veya önemli anılar için seçilen pırlanta yüzükler, aşkın ve bağlılığın sembolüdür.",
-        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder.",
-        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
+        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder."
       ],
       "percentCampaigns": [
-        "%5",
-        "%8",
         "%6",
-        "%10",
+        "%5",
+        "%9",
+        "%8",
         "%7",
-        "%12"
+        "%15",
+        "%12",
+        "%19",
+        "%10"
       ],
       "bannerImages": [
         {
           "src": "https://img.bluediamond.com.tr/img/yenilogo.png",
           "alt": "Blue Diamond",
+          "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-yibasi-firsatlari-mobile-03.12.26.jpg",
+          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
         {
@@ -232,26 +242,22 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/erkek-yuzukler-mobile-12.06.2026.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/hizli-kargo-mobile-19.09.26.jpg?v1",
-          "alt": "Blue Diamond",
-          "title": ""
         }
       ],
-      "campaignHash": "c91d9505dadcc658ebef97a169ea5186cc2d4cb70ce459b563edd0c1d20558e5",
-      "bannerHash": "c03e471322f4700c7d49980937648985c9ac0036d572d63d4aa30f9da923d767",
-      "pageHash": "78cbbece3278d6b014104eb51a878011324eea821d2fd5d56c6543c9d3f5f813"
+      "campaignHash": "ff6fd0f879370f1620dad32f09ee3c3f5f312033dd99bebed4d3f5b57a99ea45",
+      "bannerHash": "5da7640e5f5e49ae3dbb362ca4f9125275c341fa6a46740721b9b7cc386b94d2",
+      "pageHash": "eed1d71253421255b73639ac892305616cdb22fc6b597f7339c677449ec21bd7"
     },
     {
       "name": "Lizay Pırlanta",
       "url": "https://www.lizaypirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:49.761Z",
+      "scannedAt": "2026-12-04T14:41:01.296Z",
       "title": "Pırlanta ve Altın Mücevherat Modelleri ve Fiyatları | Lizay Pırlanta",
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Devamını Oku 04.12.2026 Elmas Yüzük Modelleri ve Elmas Pırlanta Farkı: Hangisi Seçilmeli?",
         "Elmas yüzük ile pırlanta yüzük aynı taştan yapılır; aradaki fark taşın nasıl kesildiğidir.",
         "Pırlanta, ışığı en çok yansıtacak şekilde kesilmiş elmastır; kuyumcuda \"elmas\" adıyla satılan taşlar ise daha sade kesilmiş, daha yumuşak ışıltılı elmaslardır.",
         "Göz alıcı bir parlaklık isteniyorsa pırlanta yüzük, nostaljik ve sakin bir ışıltı isteniyorsa elmas yüzük seçilir.",
@@ -270,8 +276,7 @@
         "Y kolyenin çizgisi aşağı doğru indiği için yakanın da aşağı doğru açılması, kolye ile kıyafetin aynı yönde durmasını sağlar.",
         "Devamını Oku 23.11.2026 Üçtaş Pırlanta Yüzük: Anlamı ve Model Önerileri Bazı yüzükler tek bir anı anlatır.",
         "Üçtaş pırlanta yüzük ise bir hikâyenin tamamını.",
-        "Yan yana dizilmiş üç pırlanta, ilk bakışta yalnızca zarif ve dengeli bir tasarım gibi görünür.",
-        "Devamını Oku 06.11.2026 Siyah Pırlanta Nedir?"
+        "Yan yana dizilmiş üç pırlanta, ilk bakışta yalnızca zarif ve dengeli bir tasarım gibi görünür."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -316,15 +321,15 @@
           "title": ""
         }
       ],
-      "campaignHash": "4d06a8df9298a23ab62f1e3f83a9d7c830483e3f3d82587c2b3d838983033dae",
+      "campaignHash": "bbf21255a18773c53bb350fbab12b5fcd15339080a6ce0287710d29846474f4b",
       "bannerHash": "7afea524eb6564d2ac92f6036a040ce05065b8f6914050f822a56f5163cf7528",
-      "pageHash": "feabb0743d81b33039a0e6036f443eba6bde85b3e8f69866f93a3126d7e996e0"
+      "pageHash": "8d4de152ce91bf572d831f5c37e5d4cd0004c048e6383ae52924728c20cf4cdd"
     },
     {
       "name": "D Diamond",
       "url": "https://www.ddiamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:50.537Z",
+      "scannedAt": "2026-12-04T14:41:02.212Z",
       "title": "D Diamond - Kıymetini Bilenlere!",
       "description": "Pırlanta modellerinde kaçırılmayacak fırsatlar! En şık pırlanta yüzük, kolye, küpe, bileklik modelleri hızlı teslimat ve indirimli fiyatlar ile D Diamond'da.",
       "h1": "Mücevher Dünyasının Uzman ve Yenilikçi Markası D Diamond",
@@ -399,15 +404,13 @@
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-03T06:59:51.487Z",
+      "scannedAt": "2026-12-04T14:41:03.577Z",
       "title": "Ariş Pırlanta",
       "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
       "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
       "campaignTexts": [
         "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
         "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Sigortalı Ücretsiz Kargo!",
-        "Kategoriler Ürünler Popüler Aramalar Tektaş Yüzük Pırlanta Kolye Beştaş Yüzük Ara Hesabım Giriş yapın Merhaba!",
         "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
         "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
         "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
@@ -419,6 +422,7 @@
         "© 2024 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
       ],
       "percentCampaigns": [
+        "%15",
         "%5"
       ],
       "bannerImages": [
@@ -463,9 +467,9 @@
           "title": ""
         }
       ],
-      "campaignHash": "314709706078ca8eddaa20bafce60e3133adb89c7413ce84dc8f09ea2f8a1b38",
+      "campaignHash": "49c390e5772ef236cb5097556b018eb371a372c93d5094ee2e20893954df7928",
       "bannerHash": "d3d6298dbb34a04776f7d5af101675d7f3b835087d746cb7bad857193af406bb",
-      "pageHash": "8769c9126594623ceccb36cde6d45877ae735036e27e79ccfe2fe3a295ddd916"
+      "pageHash": "283231cda8ab6892d63d559595a8bb7f3b29092a9d1e78d526782c53423f14b0"
     }
   ]
 }
