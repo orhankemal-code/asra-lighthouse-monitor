@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T15:33:14.032Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T19:03:54.270Z",
   "totalSites": 6,
-  "changedSites": 2,
+  "changedSites": 5,
   "failedSites": 0,
   "sites": [
     {
@@ -33,17 +33,17 @@
       "percentCampaigns": [],
       "bannerImages": [
         {
+          "src": "https://www.asrapirlanta.com/anasayfa/1920x570-web-banner-yilbasi-kolye.webp",
+          "alt": "yeniyıl",
+          "title": ""
+        },
+        {
           "src": "https://www.asrapirlanta.com/anasayfa/lotus-yuzuk-banner-web.webp",
           "alt": "ASRA Pırlanta",
           "title": ""
         },
         {
           "src": "https://www.asrapirlanta.com/anasayfa/safir-set-guncel-web-banner.webp",
-          "alt": "ASRA Pırlanta",
-          "title": ""
-        },
-        {
-          "src": "https://www.asrapirlanta.com/anasayfa/15-eylul-15-ekim-banner-web.webp",
           "alt": "ASRA Pırlanta",
           "title": ""
         },
@@ -68,15 +68,15 @@
           "title": ""
         },
         {
-          "src": "https://www.asrapirlanta.com/anasayfa/lotus-yuzuk-banner-mobil.webp",
+          "src": "https://www.asrapirlanta.com/anasayfa/800x927-mobil-banner-yilbasi-kolye.webp",
           "alt": "(max-width: 767px)",
           "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
       "strength": "Kampanya görünürlüğü sınırlı görünüyor.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -114,8 +114,10 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
         "%8",
+        "%13",
+        "%50",
+        "%14",
         "%7"
       ],
       "bannerImages": [
@@ -165,7 +167,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %7.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %13, %50, %14, %7.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -183,7 +185,6 @@
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
         "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!",
         "ÜYE OL Hızlıca üye olarak ilk siparişinize özel 2.500 TL indirim çekine sahip olabilirsiniz.",
-        "Günlük kullanım için gerçekten ideal bir model Tektaş yüzüğü aldığımda gözlerindeki mutluluğu görmek her şeye değerdi.",
         "Sade, şık ve anlam yüklü bir yüzük.",
         "Tüm siparişleriniz özel taşıma sigortası ve şık hediye seti ilebirlikte tarafınıza ulaştırılır.",
         "Hologramlı Sertifika Şık Özel Kutu Hediye Notu Ücretsiz Kargo Özel Taşıma Sigortası Bakım Garantisi Siparişiniz Nasıl Gelecek?",
@@ -196,15 +197,18 @@
         "Pırlantalar, duygusal bağları güçlendirir ve unutulmaz anılar yaratır.",
         "Kadınların hayallerini süsleyen, zarafetin ve lüksün sembolü olan pırlantaları özgün tasarımlarıyla sizlere sunan Blue Diamond ise bu sembolik değeri benimseyerek, mücevher dünyasında öncü bir rol oynamaktadır.",
         "Evlilik teklifleri, özel kutlamalar veya önemli anılar için seçilen pırlanta yüzükler, aşkın ve bağlılığın sembolüdür.",
-        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder."
+        "Pırlanta bileklikler veya küpeler ise zarafet ve şıklığı temsil eder.",
+        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
+        "%7",
         "%5",
         "%6",
-        "%8",
+        "%9",
+        "%11",
+        "%50",
         "%10",
         "%12",
-        "%7",
         "%19"
       ],
       "bannerImages": [
@@ -250,11 +254,13 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %8, %10, %12, %7, %19.",
+      "newCampaignTexts": [
+        "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %7, %5, %6, %9, %11, %50, %10, %12, %19.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -266,6 +272,8 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Ay yıldız kolye anlamını Türk bayrağından alır: ay yıldız, Türkiye'de vatan sevgisini ve millî aidiyeti ifade eden simgedir.",
+        "Altın ay yıldız kolye modelleri sade, dolu yüzeyli, taşlı ve plaka olmak üzere dört grupta toplanır; modeller sarı, beyaz ve rose altın renklerinde üretilir.",
         "Devamını Oku 04.12.2026 Elmas Yüzük Modelleri ve Elmas Pırlanta Farkı: Hangisi Seçilmeli?",
         "Elmas yüzük ile pırlanta yüzük aynı taştan yapılır; aradaki fark taşın nasıl kesildiğidir.",
         "Pırlanta, ışığı en çok yansıtacak şekilde kesilmiş elmastır; kuyumcuda \"elmas\" adıyla satılan taşlar ise daha sade kesilmiş, daha yumuşak ışıltılı elmaslardır.",
@@ -283,9 +291,7 @@
         "Y Model Kolye Kombin Rehberi Y kolye en çok V yaka, kruvaze yaka, düğmeleri açık gömlek yakası ve straplez gibi göğüs dekoltesini açık bırakan yakalarla uyum sağlar.",
         "Y kolye, zincirin göğüste birleşip aşağı doğru tek bir sarkıtla devam ettiği ve Y harfi biçimini oluşturan kolyedir.",
         "Y kolyenin çizgisi aşağı doğru indiği için yakanın da aşağı doğru açılması, kolye ile kıyafetin aynı yönde durmasını sağlar.",
-        "Devamını Oku 23.11.2026 Üçtaş Pırlanta Yüzük: Anlamı ve Model Önerileri Bazı yüzükler tek bir anı anlatır.",
-        "Üçtaş pırlanta yüzük ise bir hikâyenin tamamını.",
-        "Yan yana dizilmiş üç pırlanta, ilk bakışta yalnızca zarif ve dengeli bir tasarım gibi görünür."
+        "Devamını Oku 23.11.2026 Üçtaş Pırlanta Yüzük: Anlamı ve Model Önerileri Bazı yüzükler tek bir anı anlatır."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -331,10 +337,13 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "Ay yıldız kolye anlamını Türk bayrağından alır: ay yıldız, Türkiye'de vatan sevgisini ve millî aidiyeti ifade eden simgedir.",
+        "Altın ay yıldız kolye modelleri sade, dolu yüzeyli, taşlı ve plaka olmak üzere dört grupta toplanır; modeller sarı, beyaz ve rose altın renklerinde üretilir."
+      ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -394,25 +403,25 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-g%C3%BCncel-indirim-firsat.jpg",
-          "alt": "Tasarım Pırlanta Kolyeler",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-g%C3%BCncel-dd-esra-erol.jpg",
+          "alt": "Prenses Tektaş Pırlanta Yüzükler",
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-mobil-banner-indirim-firsat-esra-erol-dd-.jpg",
-          "alt": "Oval Tektaş Pırlanta Yüzükler",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-mobil-renklitaspirlantalar-baslayan-fiyatlarla.jpg",
+          "alt": "Renkli Taş Pırlantalar",
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-indirim-g%C3%BCncel-banner-firsat-dd-esra-erol.jpg",
-          "alt": "Lotus Pırlanta Koleksiyonu",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-kampanya-indirim-erkek-koleksiyonu-banner-mobil.jpg",
+          "alt": "D Diamond Erkek Koleksiyonu",
           "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -493,8 +502,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %8); D Diamond (%50, %100); Ariş Pırlanta (%15, %5).",
-  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
-  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
+  "aiComment": "Bugün 5 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%7, %5, %6); D Diamond (%50, %100); Ariş Pırlanta (%15, %5).",
+  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
