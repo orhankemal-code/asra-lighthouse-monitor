@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T22:27:47.424Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T23:17:15.396Z",
   "totalSites": 6,
   "changedSites": 3,
   "failedSites": 0,
@@ -114,10 +114,13 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
         "%50",
+        "%7",
         "%17",
-        "%7"
+        "%14",
+        "%8",
+        "%13",
+        "%16"
       ],
       "bannerImages": [
         {
@@ -166,7 +169,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %7.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %17, %14, %8, %13, %16.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -200,15 +203,12 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%7",
         "%5",
-        "%11",
         "%6",
-        "%50",
-        "%62",
         "%12",
-        "%10",
-        "%8"
+        "%8",
+        "%50",
+        "%10"
       ],
       "bannerImages": [
         {
@@ -257,7 +257,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %7, %5, %11, %6, %50, %62, %12, %10, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %12, %8, %50, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -298,6 +298,11 @@
           "title": ""
         },
         {
+          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/1520x575-3-tr-119.jpg?282",
+          "alt": "Banner",
+          "title": ""
+        },
+        {
           "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/yk-1520x575-a-tr-117.jpg?282",
           "alt": "Aralık 2026 - Yeni Yıl Altın",
           "title": ""
@@ -326,17 +331,12 @@
           "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/512/450x600-safir-tr-16.jpg?512",
           "alt": "safir",
           "title": ""
-        },
-        {
-          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/512/450x600-zumrut-tr-17.jpg?512",
-          "alt": "Banner",
-          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -491,14 +491,14 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
   "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%7, %5, %11); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
-  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
-  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
+  "actionOne": "Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %12); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
