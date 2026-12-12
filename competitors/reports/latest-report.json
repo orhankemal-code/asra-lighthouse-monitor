@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T23:17:15.396Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T21:58:54.290Z",
   "totalSites": 6,
   "changedSites": 3,
   "failedSites": 0,
@@ -114,13 +114,14 @@
       "percentCampaigns": [
         "%5",
         "%10",
+        "%8",
         "%50",
-        "%7",
+        "%13",
         "%17",
         "%14",
-        "%8",
-        "%13",
-        "%16"
+        "%23",
+        "%7",
+        "%9"
       ],
       "bannerImages": [
         {
@@ -169,7 +170,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %17, %14, %8, %13, %16.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %13, %17, %14, %23, %7, %9.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -204,10 +205,12 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%6",
         "%12",
+        "%6",
         "%8",
+        "%7",
         "%50",
+        "%62",
         "%10"
       ],
       "bannerImages": [
@@ -257,7 +260,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %12, %8, %50, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %12, %6, %8, %7, %50, %62, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -335,8 +338,8 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": true,
-      "pageChanged": true,
+      "bannerChanged": false,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -368,6 +371,7 @@
       ],
       "percentCampaigns": [
         "%50",
+        "%9",
         "%100",
         "%8"
       ],
@@ -416,9 +420,9 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": false,
+      "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %9, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -498,7 +502,7 @@
     }
   ],
   "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %12); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
-  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
+  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %12, %6); D Diamond (%50, %9, %100); Ariş Pırlanta (%15, %5).",
+  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
+  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
 }
