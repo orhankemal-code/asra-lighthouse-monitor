@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T01:23:45.391Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:12:52.404Z",
   "totalSites": 6,
-  "changedSites": 3,
+  "changedSites": 4,
   "failedSites": 0,
   "sites": [
     {
@@ -114,16 +114,22 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
         "%50",
-        "%17",
         "%7",
-        "%14"
+        "%14",
+        "%13",
+        "%8",
+        "%17"
       ],
       "bannerImages": [
         {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yeni-yil-zensiz-olmaz-ana-banner-mobile-03.12.26.jpg?v=3",
           "alt": "Yeni Yıl Zen'siz Olmaz",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/evet-mobile-15.12.2026.jpg?v=3",
+          "alt": "Evet - Tektaş Kreatifi",
           "title": ""
         },
         {
@@ -155,11 +161,6 @@
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektaslar-mobile-04.12.26.jpg",
           "alt": "Tasarım Tektaş Pırlanta Yüzükler",
           "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-pirlanta-mobile-04.12.26.jpg",
-          "alt": "ZEN | Oval Pırlanta Yüzük",
-          "title": ""
         }
       ],
       "hasPrevious": true,
@@ -167,7 +168,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %7, %14.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %14, %13, %8, %17.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -201,11 +202,13 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
+        "%6",
         "%5",
+        "%11",
         "%8",
-        "%7",
-        "%12",
         "%50",
+        "%62",
+        "%12",
         "%10",
         "%56"
       ],
@@ -256,7 +259,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %8, %7, %12, %50, %10, %56.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %11, %8, %50, %62, %12, %10, %56.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -268,6 +271,10 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Hangi Yüzükte Olmaz?",
+        "Yüzük daraltma, halkanın alt kısmından küçük bir parça çıkarılarak yapılır; yüzük genişletme ise parça eklenerek ya da halka esnetilerek.",
+        "Taşların halkayı tam çevrelediği tamtur modellerde ve bazı desenli yüzüklerde ölçü genelde değiştirilemez.",
+        "Devamını Oku 16.12.2026 Yüzük Takma Konuşması Nasıl Yapılır?",
         "Yüzük takma konuşması dört adımda yapılır: misafirleri selamlama, çiftten söz etme, yüzükleri takma ve iyi dileklerle kurdeleyi kesme.",
         "Devamını Oku 14.12.2026 Ay Yıldız Kolye Anlamı ve Altın Ay Yıldız Kolye Modelleri Ay yıldız kolye, hilal ve beş köşeli yıldızdan oluşan ay yıldız simgesini taşıyan kolyedir.",
         "Ay yıldız kolye anlamını Türk bayrağından alır: ay yıldız, Türkiye'de vatan sevgisini ve millî aidiyeti ifade eden simgedir.",
@@ -283,11 +290,7 @@
         "Zincir Modelleri, Uzunluk ve Uçlar Erkek altın kolye; ayar, zincir modeli, uzunluk, kalınlık ve uç olmak üzere beş ölçüte bakılarak seçilir.",
         "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir.",
         "Devamını Oku 27.11.2026 Markiz Kesim Yüzük Nedir?",
-        "Anlamı, Avantajları ve Modelleri Markiz kesim yüzük, iki ucu sivri ve ortası geniş, mekik biçimli markiz kesim taş taşıyan yüzüktür.",
-        "Markiz kesim yüzüğün iki temel avantajı, taşın aynı karattaki yuvarlak taştan daha uzun olması ve parmağı daha uzun göstermesidir; markiz yüzük modelleri tektaş, halo, üç taş ve yatay yerleşimli olarak ayrılır.",
-        "Devamını Oku 25.11.2026 Y Kolye Hangi Yakayla Takılır?",
-        "Y Model Kolye Kombin Rehberi Y kolye en çok V yaka, kruvaze yaka, düğmeleri açık gömlek yakası ve straplez gibi göğüs dekoltesini açık bırakan yakalarla uyum sağlar.",
-        "Y kolye, zincirin göğüste birleşip aşağı doğru tek bir sarkıtla devam ettiği ve Y harfi biçimini oluşturan kolyedir."
+        "Anlamı, Avantajları ve Modelleri Markiz kesim yüzük, iki ucu sivri ve ortası geniş, mekik biçimli markiz kesim taş taşıyan yüzüktür."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -337,8 +340,10 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [
-        "Yüzük takma konuşması dört adımda yapılır: misafirleri selamlama, çiftten söz etme, yüzükleri takma ve iyi dileklerle kurdeleyi kesme.",
-        "Devamını Oku 14.12.2026 Ay Yıldız Kolye Anlamı ve Altın Ay Yıldız Kolye Modelleri Ay yıldız kolye, hilal ve beş köşeli yıldızdan oluşan ay yıldız simgesini taşıyan kolyedir."
+        "Hangi Yüzükte Olmaz?",
+        "Yüzük daraltma, halkanın alt kısmından küçük bir parça çıkarılarak yapılır; yüzük genişletme ise parça eklenerek ya da halka esnetilerek.",
+        "Taşların halkayı tam çevrelediği tamtur modellerde ve bazı desenli yüzüklerde ölçü genelde değiştirilemez.",
+        "Devamını Oku 16.12.2026 Yüzük Takma Konuşması Nasıl Yapılır?"
       ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -356,7 +361,7 @@
         "Pırlanta Kalp Kolye Hediye!",
         "Online Özel İlk Üyeliğe 500 TL İndirim Çeki Hediye!",
         "IŞIKLI YÜZÜK KUTUSU Bütün yüzük siparişleriniz online’a özel hediye paketi içerisinde, ışıklı yüzük kutusunda gönderilmektedir.",
-        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 6 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 1 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
         "1500 TL İNDİRİM ÇEKİ Yeni üyelere özel!",
         "İlk alışverişinizde 29.990 TL ve üzeri alışverişlerinizde 1.500 TL indirim çeki hediye!",
         "Siparişiniz, mücevherinize ait sertifikası ve varsa hediye notunuzla birlikte özel mücevher kutusunda ücretsiz ve sigortalı olarak gönderilecektir.",
@@ -370,8 +375,8 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%100",
-        "%8"
+        "%8",
+        "%100"
       ],
       "bannerImages": [
         {
@@ -385,8 +390,8 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-mobil-kampanya-banner-esra-erol-firsat.jpg",
-          "alt": "Pırlantalı İnci Kolye Hediye",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-kampanya-indirim-erkek-koleksiyonu-banner-mobil.jpg",
+          "alt": "D Diamond Erkek Koleksiyonu",
           "title": ""
         },
         {
@@ -400,6 +405,11 @@
           "title": ""
         },
         {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/pirlanta-kalp-kolye-hediye-mobile.jpg",
+          "alt": "Pırlantalı Kalp Kolye Hediye",
+          "title": ""
+        },
+        {
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-g%C3%BCncel-dd-esra-erol.jpg",
           "alt": "Prenses Tektaş Pırlanta Yüzükler",
           "title": ""
@@ -408,19 +418,16 @@
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-mobil-renklitaspirlantalar-baslayan-fiyatlarla.jpg",
           "alt": "Renkli Taş Pırlantalar",
           "title": ""
-        },
-        {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-kampanya-indirim-erkek-koleksiyonu-banner-mobil.jpg",
-          "alt": "D Diamond Erkek Koleksiyonu",
-          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "campaignChanged": true,
+      "bannerChanged": true,
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 1 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır."
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %8, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -499,8 +506,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Zen Pırlanta, Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %8, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Zen Pırlanta, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%6, %5, %11); D Diamond (%50, %8, %100); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }

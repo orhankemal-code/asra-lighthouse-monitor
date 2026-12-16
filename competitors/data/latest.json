@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T01:23:45.257Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:12:52.240Z",
   "results": [
     {
       "name": "Asra Pırlanta",
       "url": "https://www.asrapirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:35.924Z",
+      "scannedAt": "2026-12-16T02:12:43.344Z",
       "title": "Asra | Zarif Pırlanta ve Altın Takı Koleksiyonları",
       "description": "Asra’da modern ve zamansız pırlanta ile altın takı koleksiyonlarını inceleyin. Özgün tasarımlar ve güvenli alışveriş avantajları sizi bekliyor.",
       "h1": "Asra Pırlanta | Eşsiz Pırlanta Modelleri ve Özel Fiyatlar",
@@ -78,7 +78,7 @@
       "name": "Zen Pırlanta",
       "url": "https://www.zenpirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:37.306Z",
+      "scannedAt": "2026-12-16T02:12:44.404Z",
       "title": "ZEN Pırlanta - Yeni Sezon Pırlanta Modelleri Online Mağazada!",
       "description": "En yeni pırlanta modellerini, yeni sezon pırlanta mücevher kataloglarımızı görüntüleyin! ZEN Pırlanta online mağazasını ziyaret edin!",
       "h1": "ZEN Pırlanta",
@@ -107,16 +107,22 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
         "%50",
-        "%17",
         "%7",
-        "%14"
+        "%14",
+        "%13",
+        "%8",
+        "%17"
       ],
       "bannerImages": [
         {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yeni-yil-zensiz-olmaz-ana-banner-mobile-03.12.26.jpg?v=3",
           "alt": "Yeni Yıl Zen'siz Olmaz",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/evet-mobile-15.12.2026.jpg?v=3",
+          "alt": "Evet - Tektaş Kreatifi",
           "title": ""
         },
         {
@@ -148,22 +154,17 @@
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektaslar-mobile-04.12.26.jpg",
           "alt": "Tasarım Tektaş Pırlanta Yüzükler",
           "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/oval-pirlanta-mobile-04.12.26.jpg",
-          "alt": "ZEN | Oval Pırlanta Yüzük",
-          "title": ""
         }
       ],
       "campaignHash": "56b9c2058e1387acc16abb8b0935ce1adee188f08042a739405edf9ccaf33b31",
-      "bannerHash": "2a7e04387c91c082bc2996315c4ada9d7e0701c3c66727f5f688797b49347c66",
-      "pageHash": "c4aa73eec26d4e215cb7ed4a9ad33021ebf54af6d0c9f5401adb5207a702afb7"
+      "bannerHash": "037f30d56725d5fe911935bcfb2c39ca987016fd5be4d6f1cfae9a10e553c574",
+      "pageHash": "ef8c2085610da7d329fb1e0e53ff2cb8b5981bba56cef69a36c03a82a1345a3b"
     },
     {
       "name": "Blue Diamond",
       "url": "https://www.bluediamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:38.669Z",
+      "scannedAt": "2026-12-16T02:12:45.477Z",
       "title": "Blue Diamond - Yeni Sezon Pırlanta Modelleri Bluediamond'da!",
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
@@ -190,11 +191,13 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
+        "%6",
         "%5",
+        "%11",
         "%8",
-        "%7",
-        "%12",
         "%50",
+        "%62",
+        "%12",
         "%10",
         "%56"
       ],
@@ -242,17 +245,21 @@
       ],
       "campaignHash": "5ff7d2bf7cc296a21feccd743a5af279c93f63f84b4da226e55f740f7dc42638",
       "bannerHash": "ee38804ca7d83196c62b265e72b172cc47b0853f94fae444afb53af77c675cac",
-      "pageHash": "82dc5e7d7f4fe49d15d7f467d691a4f0e20c9adac1446cec0cea28dbf7885831"
+      "pageHash": "1ef3109d9c8c7a3f9a218a6a8d0f6dac8dbc14d4e1e4a7ad57df5d502b4399e3"
     },
     {
       "name": "Lizay Pırlanta",
       "url": "https://www.lizaypirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:40.356Z",
+      "scannedAt": "2026-12-16T02:12:47.295Z",
       "title": "Pırlanta ve Altın Mücevherat Modelleri ve Fiyatları | Lizay Pırlanta",
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Hangi Yüzükte Olmaz?",
+        "Yüzük daraltma, halkanın alt kısmından küçük bir parça çıkarılarak yapılır; yüzük genişletme ise parça eklenerek ya da halka esnetilerek.",
+        "Taşların halkayı tam çevrelediği tamtur modellerde ve bazı desenli yüzüklerde ölçü genelde değiştirilemez.",
+        "Devamını Oku 16.12.2026 Yüzük Takma Konuşması Nasıl Yapılır?",
         "Yüzük takma konuşması dört adımda yapılır: misafirleri selamlama, çiftten söz etme, yüzükleri takma ve iyi dileklerle kurdeleyi kesme.",
         "Devamını Oku 14.12.2026 Ay Yıldız Kolye Anlamı ve Altın Ay Yıldız Kolye Modelleri Ay yıldız kolye, hilal ve beş köşeli yıldızdan oluşan ay yıldız simgesini taşıyan kolyedir.",
         "Ay yıldız kolye anlamını Türk bayrağından alır: ay yıldız, Türkiye'de vatan sevgisini ve millî aidiyeti ifade eden simgedir.",
@@ -268,11 +275,7 @@
         "Zincir Modelleri, Uzunluk ve Uçlar Erkek altın kolye; ayar, zincir modeli, uzunluk, kalınlık ve uç olmak üzere beş ölçüte bakılarak seçilir.",
         "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir.",
         "Devamını Oku 27.11.2026 Markiz Kesim Yüzük Nedir?",
-        "Anlamı, Avantajları ve Modelleri Markiz kesim yüzük, iki ucu sivri ve ortası geniş, mekik biçimli markiz kesim taş taşıyan yüzüktür.",
-        "Markiz kesim yüzüğün iki temel avantajı, taşın aynı karattaki yuvarlak taştan daha uzun olması ve parmağı daha uzun göstermesidir; markiz yüzük modelleri tektaş, halo, üç taş ve yatay yerleşimli olarak ayrılır.",
-        "Devamını Oku 25.11.2026 Y Kolye Hangi Yakayla Takılır?",
-        "Y Model Kolye Kombin Rehberi Y kolye en çok V yaka, kruvaze yaka, düğmeleri açık gömlek yakası ve straplez gibi göğüs dekoltesini açık bırakan yakalarla uyum sağlar.",
-        "Y kolye, zincirin göğüste birleşip aşağı doğru tek bir sarkıtla devam ettiği ve Y harfi biçimini oluşturan kolyedir."
+        "Anlamı, Avantajları ve Modelleri Markiz kesim yüzük, iki ucu sivri ve ortası geniş, mekik biçimli markiz kesim taş taşıyan yüzüktür."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -317,15 +320,15 @@
           "title": ""
         }
       ],
-      "campaignHash": "28f17e1fa4fa8292b78eb69abe8ecc6e5ff3263a3f4258ad99277f53228352fb",
+      "campaignHash": "1a218d37d5c8d3767ecb2c11081c7e400a268fc18e9335a499b05d26d37929f5",
       "bannerHash": "96844922e01bb178d261b06dff5c3391c92eaa94ac03a78b42cc2df4536631b2",
-      "pageHash": "3270c9adcd2674df41d938bba40c7fa3dc5bb95acbac87080eb977676db9711c"
+      "pageHash": "f83a43af5fc9cf73ccc7e148f74b3134bd464bde4cee96fd3cc0d1d010cfb062"
     },
     {
       "name": "D Diamond",
       "url": "https://www.ddiamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:41.324Z",
+      "scannedAt": "2026-12-16T02:12:48.202Z",
       "title": "D Diamond - Kıymetini Bilenlere!",
       "description": "Pırlanta modellerinde kaçırılmayacak fırsatlar! En şık pırlanta yüzük, kolye, küpe, bileklik modelleri hızlı teslimat ve indirimli fiyatlar ile D Diamond'da.",
       "h1": "Mücevher Dünyasının Uzman ve Yenilikçi Markası D Diamond",
@@ -334,7 +337,7 @@
         "Pırlanta Kalp Kolye Hediye!",
         "Online Özel İlk Üyeliğe 500 TL İndirim Çeki Hediye!",
         "IŞIKLI YÜZÜK KUTUSU Bütün yüzük siparişleriniz online’a özel hediye paketi içerisinde, ışıklı yüzük kutusunda gönderilmektedir.",
-        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 6 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 1 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
         "1500 TL İNDİRİM ÇEKİ Yeni üyelere özel!",
         "İlk alışverişinizde 29.990 TL ve üzeri alışverişlerinizde 1.500 TL indirim çeki hediye!",
         "Siparişiniz, mücevherinize ait sertifikası ve varsa hediye notunuzla birlikte özel mücevher kutusunda ücretsiz ve sigortalı olarak gönderilecektir.",
@@ -348,8 +351,8 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%100",
-        "%8"
+        "%8",
+        "%100"
       ],
       "bannerImages": [
         {
@@ -363,8 +366,8 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-mobil-kampanya-banner-esra-erol-firsat.jpg",
-          "alt": "Pırlantalı İnci Kolye Hediye",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-kampanya-indirim-erkek-koleksiyonu-banner-mobil.jpg",
+          "alt": "D Diamond Erkek Koleksiyonu",
           "title": ""
         },
         {
@@ -378,6 +381,11 @@
           "title": ""
         },
         {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/pirlanta-kalp-kolye-hediye-mobile.jpg",
+          "alt": "Pırlantalı Kalp Kolye Hediye",
+          "title": ""
+        },
+        {
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-g%C3%BCncel-dd-esra-erol.jpg",
           "alt": "Prenses Tektaş Pırlanta Yüzükler",
           "title": ""
@@ -386,22 +394,17 @@
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-mobil-renklitaspirlantalar-baslayan-fiyatlarla.jpg",
           "alt": "Renkli Taş Pırlantalar",
           "title": ""
-        },
-        {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-kampanya-indirim-erkek-koleksiyonu-banner-mobil.jpg",
-          "alt": "D Diamond Erkek Koleksiyonu",
-          "title": ""
         }
       ],
-      "campaignHash": "2959ec4ce83b891f5d95ce0ab9907ff8d9ca835ea3396a76d3d228436bfa0bb4",
-      "bannerHash": "7b8739ef339dba82a1e0aa6cb8f9b5eb907a32181b4d47ad07cbd2cfa26d68ea",
-      "pageHash": "1dea135cf60af721cbd743f7aa42b1ca0fa7d907a26b368dbc933386916bc5e9"
+      "campaignHash": "c54ce0c09bf0e5c0b0a458e992e8f322caddfc321f74784906bb47c27da8080d",
+      "bannerHash": "d3dc229278cb77a821d2c177c45a609c7bee7e8a22578f9f53097c1126176d5a",
+      "pageHash": "45ac927a32b6a0819c009c4db68a1ab12904afacd1d5630722978d239c10e108"
     },
     {
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-15T01:23:43.246Z",
+      "scannedAt": "2026-12-16T02:12:50.131Z",
       "title": "Ariş Pırlanta",
       "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
       "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
