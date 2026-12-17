@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T17:03:10.956Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T12:52:05.416Z",
   "totalSites": 6,
-  "changedSites": 2,
+  "changedSites": 3,
   "failedSites": 0,
   "sites": [
     {
@@ -114,12 +114,11 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
-        "%7",
-        "%14",
-        "%13",
         "%8",
-        "%17"
+        "%50",
+        "%17",
+        "%14",
+        "%7"
       ],
       "bannerImages": [
         {
@@ -166,9 +165,9 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": false,
+      "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %14, %13, %8, %17.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %14, %7.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -204,14 +203,12 @@
       "percentCampaigns": [
         "%5",
         "%15",
+        "%8",
         "%7",
-        "%55",
-        "%6",
         "%50",
-        "%11",
+        "%12",
         "%10",
-        "%56",
-        "%12"
+        "%56"
       ],
       "bannerImages": [
         {
@@ -260,7 +257,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %15, %7, %55, %6, %50, %11, %10, %56, %12.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %15, %8, %7, %50, %12, %10, %56.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -367,12 +364,14 @@
         "Nesilden nesile aktarılan mücevher geleneği ve usta el işçiliğinin ürünü en seçkin pırlanta mücevherler, D Diamond’ın özel koleksiyonlarında hayat buluyor.",
         "D Diamond dokunuşlarıyla tasarlanmış baget yüzük, pırlanta yüzük ve tektaş yüzük koleksiyonları, tüm detaylarıyla aşkınıza çok yakışacak!",
         "Kaliteli mücevherler, benzersiz detaylı tasarımların yer aldığı göz alıcı koleksiyonlar, eşsiz bir hediye seçeneği olarak ön plana çıkıyor.",
-        "Pırlanta yüzük, pırlanta kolye ve baget yüzük başta olmak üzere birçok özgün tasarıma hayat veren D Diamond, mücevher dünyasında kendisine çok özel bir yer ediniyor."
+        "Pırlanta yüzük, pırlanta kolye ve baget yüzük başta olmak üzere birçok özgün tasarıma hayat veren D Diamond, mücevher dünyasında kendisine çok özel bir yer ediniyor.",
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 3 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır."
       ],
       "percentCampaigns": [
         "%50",
-        "%100",
-        "%8"
+        "%9",
+        "%8",
+        "%100"
       ],
       "bannerImages": [
         {
@@ -417,11 +416,13 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "newCampaignTexts": [
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 3 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır."
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %9, %8, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -500,8 +501,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %15, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
-  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
-  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
+  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %15, %8); D Diamond (%50, %9, %8); Ariş Pırlanta (%15, %5).",
+  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
