@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T12:52:05.416Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T12:31:52.366Z",
   "totalSites": 6,
   "changedSites": 3,
   "failedSites": 0,
@@ -114,11 +114,13 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
         "%50",
-        "%17",
+        "%13",
+        "%7",
         "%14",
-        "%7"
+        "%9",
+        "%8",
+        "%17"
       ],
       "bannerImages": [
         {
@@ -142,32 +144,32 @@
           "title": ""
         },
         {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/vintage-saat-mobile-17.12.26.jpg?v=3",
+          "alt": "Çok Sevilen Saat Kolye",
+          "title": ""
+        },
+        {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/evet-dedim-20-11-2026-750x750_mobile_ana_banner.jpg?v=3",
           "alt": "Evet Dedim Kalbi - AnaBanner",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/ayni-gun-kargo-guncel-mobile.jpg",
+          "alt": "Aynı Gün Kargo - Aralık",
           "title": ""
         },
         {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/lotus-tektas-30-11-2026-750x750_mobile_ana_banner.jpg",
           "alt": "Lotus Tektaş Pırlanta Yüzükler",
           "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/set-kampanyasi-aralik-750x750_mobile_ana_banner.jpg",
-          "alt": "Set Kampanyası - Aralık",
-          "title": ""
-        },
-        {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/tasarim-tektaslar-mobile-04.12.26.jpg",
-          "alt": "Tasarım Tektaş Pırlanta Yüzükler",
-          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %14, %7.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %13, %7, %14, %9, %8, %17.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -202,10 +204,12 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%15",
-        "%8",
+        "%9",
+        "%11",
         "%7",
+        "%8",
         "%50",
+        "%62",
         "%12",
         "%10",
         "%56"
@@ -242,22 +246,22 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobilefiyatsiz-16.10.26.jpg?v1",
+          "src": "https://img.bluediamond.com.tr/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/tasarim-pirlanta-kolye-hediye-mobile-01.10.2026.jpg?v1",
+          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobilefiyatsiz-16.10.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %15, %8, %7, %50, %12, %10, %56.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %9, %11, %7, %8, %50, %62, %12, %10, %56.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -354,7 +358,7 @@
         "Pırlanta Kalp Kolye Hediye!",
         "Online Özel İlk Üyeliğe 500 TL İndirim Çeki Hediye!",
         "IŞIKLI YÜZÜK KUTUSU Bütün yüzük siparişleriniz online’a özel hediye paketi içerisinde, ışıklı yüzük kutusunda gönderilmektedir.",
-        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 1 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
+        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 3 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır.",
         "1500 TL İNDİRİM ÇEKİ Yeni üyelere özel!",
         "İlk alışverişinizde 29.990 TL ve üzeri alışverişlerinizde 1.500 TL indirim çeki hediye!",
         "Siparişiniz, mücevherinize ait sertifikası ve varsa hediye notunuzla birlikte özel mücevher kutusunda ücretsiz ve sigortalı olarak gönderilecektir.",
@@ -364,12 +368,10 @@
         "Nesilden nesile aktarılan mücevher geleneği ve usta el işçiliğinin ürünü en seçkin pırlanta mücevherler, D Diamond’ın özel koleksiyonlarında hayat buluyor.",
         "D Diamond dokunuşlarıyla tasarlanmış baget yüzük, pırlanta yüzük ve tektaş yüzük koleksiyonları, tüm detaylarıyla aşkınıza çok yakışacak!",
         "Kaliteli mücevherler, benzersiz detaylı tasarımların yer aldığı göz alıcı koleksiyonlar, eşsiz bir hediye seçeneği olarak ön plana çıkıyor.",
-        "Pırlanta yüzük, pırlanta kolye ve baget yüzük başta olmak üzere birçok özgün tasarıma hayat veren D Diamond, mücevher dünyasında kendisine çok özel bir yer ediniyor.",
-        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 3 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır."
+        "Pırlanta yüzük, pırlanta kolye ve baget yüzük başta olmak üzere birçok özgün tasarıma hayat veren D Diamond, mücevher dünyasında kendisine çok özel bir yer ediniyor."
       ],
       "percentCampaigns": [
         "%50",
-        "%9",
         "%8",
         "%100"
       ],
@@ -380,8 +382,8 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-satin-al-kampanya-banner-mobil-dd-ddddd.jpg",
-          "alt": "hızlı-gönderi",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg",
+          "alt": "Aynı Gün Kargo Aralık",
           "title": ""
         },
         {
@@ -417,12 +419,10 @@
       ],
       "hasPrevious": true,
       "campaignChanged": true,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [
-        "YÜZÜK ÖLÇÜ DEĞİŞİM HAKKI Online’a özel, ölçüsü uymayan yüzüklerde 3 ay içerisinde 1 defaya mahsus ölçü değişim hakkı bulunmaktadır."
-      ],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %9, %8, %100.",
+      "newCampaignTexts": [],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %8, %100.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -502,7 +502,7 @@
     }
   ],
   "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %15, %8); D Diamond (%50, %9, %8); Ariş Pırlanta (%15, %5).",
+  "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %9, %11); D Diamond (%50, %8, %100); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
