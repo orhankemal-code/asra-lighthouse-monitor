@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:54:28.990Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:59:52.676Z",
   "totalSites": 6,
-  "changedSites": 3,
+  "changedSites": 2,
   "failedSites": 0,
   "sites": [
     {
@@ -115,10 +115,12 @@
         "%5",
         "%10",
         "%50",
-        "%8",
-        "%14",
+        "%17",
         "%7",
-        "%16"
+        "%14",
+        "%8",
+        "%16",
+        "%13"
       ],
       "bannerImages": [
         {
@@ -167,7 +169,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %14, %7, %16.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %17, %7, %14, %8, %16, %13.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -201,14 +203,14 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%11",
         "%5",
-        "%8",
+        "%11",
         "%7",
+        "%6",
         "%50",
-        "%12",
         "%10",
-        "%56"
+        "%56",
+        "%12"
       ],
       "bannerImages": [
         {
@@ -257,7 +259,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %11, %5, %8, %7, %50, %12, %10, %56.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %11, %7, %6, %50, %10, %56, %12.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -416,7 +418,7 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -497,8 +499,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%11, %5, %8); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %11, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
   "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
 }

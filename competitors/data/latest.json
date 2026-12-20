@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:54:28.789Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:59:52.445Z",
   "results": [
     {
       "name": "Asra Pırlanta",
       "url": "https://www.asrapirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:22.457Z",
+      "scannedAt": "2026-12-20T11:59:41.921Z",
       "title": "Asra | Zarif Pırlanta ve Altın Takı Koleksiyonları",
       "description": "Asra’da modern ve zamansız pırlanta ile altın takı koleksiyonlarını inceleyin. Özgün tasarımlar ve güvenli alışveriş avantajları sizi bekliyor.",
       "h1": "Asra Pırlanta | Eşsiz Pırlanta Modelleri ve Özel Fiyatlar",
@@ -78,7 +78,7 @@
       "name": "Zen Pırlanta",
       "url": "https://www.zenpirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:23.416Z",
+      "scannedAt": "2026-12-20T11:59:43.384Z",
       "title": "ZEN Pırlanta - Yeni Sezon Pırlanta Modelleri Online Mağazada!",
       "description": "En yeni pırlanta modellerini, yeni sezon pırlanta mücevher kataloglarımızı görüntüleyin! ZEN Pırlanta online mağazasını ziyaret edin!",
       "h1": "ZEN Pırlanta",
@@ -108,10 +108,12 @@
         "%5",
         "%10",
         "%50",
-        "%8",
-        "%14",
+        "%17",
         "%7",
-        "%16"
+        "%14",
+        "%8",
+        "%16",
+        "%13"
       ],
       "bannerImages": [
         {
@@ -157,13 +159,13 @@
       ],
       "campaignHash": "56b9c2058e1387acc16abb8b0935ce1adee188f08042a739405edf9ccaf33b31",
       "bannerHash": "367ff83409bf160edf62c527485e7dcb527553f7b3cf31b1fd937f046fea7760",
-      "pageHash": "8befae1e95c8d76af7986fe39515b0d306f7920685cdd78b39c7b5af882b2bff"
+      "pageHash": "b9876a78218c21445c95960afa47eef5ff4c9d113c3a19b92f26615767734a28"
     },
     {
       "name": "Blue Diamond",
       "url": "https://www.bluediamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:24.340Z",
+      "scannedAt": "2026-12-20T11:59:44.821Z",
       "title": "Blue Diamond - Yeni Sezon Pırlanta Modelleri Bluediamond'da!",
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
@@ -190,14 +192,14 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%11",
         "%5",
-        "%8",
+        "%11",
         "%7",
+        "%6",
         "%50",
-        "%12",
         "%10",
-        "%56"
+        "%56",
+        "%12"
       ],
       "bannerImages": [
         {
@@ -243,13 +245,13 @@
       ],
       "campaignHash": "5ff7d2bf7cc296a21feccd743a5af279c93f63f84b4da226e55f740f7dc42638",
       "bannerHash": "3c0774ba2c1b17af91a1b352af2d670fa46895ac24845f49261033df01bc37f0",
-      "pageHash": "49672980df8e40042bddd35b64187b167300a313627be550bec926cef2d099b9"
+      "pageHash": "ace07281d2ad8e8efbb974a089240f25fc82d2a41039c088aa2df531525ce1d4"
     },
     {
       "name": "Lizay Pırlanta",
       "url": "https://www.lizaypirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:25.375Z",
+      "scannedAt": "2026-12-20T11:59:48.054Z",
       "title": "Pırlanta ve Altın Mücevherat Modelleri ve Fiyatları | Lizay Pırlanta",
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
@@ -326,7 +328,7 @@
       "name": "D Diamond",
       "url": "https://www.ddiamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:26.031Z",
+      "scannedAt": "2026-12-20T11:59:48.948Z",
       "title": "D Diamond - Kıymetini Bilenlere!",
       "description": "Pırlanta modellerinde kaçırılmayacak fırsatlar! En şık pırlanta yüzük, kolye, küpe, bileklik modelleri hızlı teslimat ve indirimli fiyatlar ile D Diamond'da.",
       "h1": "Mücevher Dünyasının Uzman ve Yenilikçi Markası D Diamond",
@@ -402,7 +404,7 @@
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-19T11:54:27.092Z",
+      "scannedAt": "2026-12-20T11:59:50.436Z",
       "title": "Ariş Pırlanta",
       "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
       "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
