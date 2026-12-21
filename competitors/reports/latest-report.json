@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T11:59:52.676Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T14:58:05.359Z",
   "totalSites": 6,
-  "changedSites": 2,
-  "failedSites": 0,
+  "changedSites": 4,
+  "failedSites": 1,
   "sites": [
     {
       "name": "Asra Pırlanta",
@@ -90,7 +90,7 @@
       "description": "En yeni pırlanta modellerini, yeni sezon pırlanta mücevher kataloglarımızı görüntüleyin! ZEN Pırlanta online mağazasını ziyaret edin!",
       "h1": "ZEN Pırlanta",
       "campaignTexts": [
-        "STAY TURKEY VISIT UNITED STATES Yeni Diamond Card'lı Olanlara İlk Online Alışverişte %5 İndirim!",
+        "STAY TURKEY VISIT UNITED STATES YENİ YIL ZEN'SİZ OLMAZ Yeni Diamond Card'lı Olanlara İlk Online Alışverişte %5 İndirim!",
         "Tıklayın Pırlantamın garanti kaydını nasıl yapabilirim?",
         "Tıklayın ZEN Pırlanta Zen Pırlanta, özenle seçilmiş ve eşsiz tasarımlarla buluşturduğu pırlantaları sizlere sunar.",
         "Her pırlanta, ışıltısı, zarafeti ve taşıdığı anlamla sizin kadar özel bir hikâye anlatır.",
@@ -115,17 +115,21 @@
         "%5",
         "%10",
         "%50",
-        "%17",
-        "%7",
         "%14",
         "%8",
-        "%16",
-        "%13"
+        "%7",
+        "%19",
+        "%16"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yeni-yil-zensiz-olmaz-ana-banner-mobile-03.12.26.jpg?v=3",
-          "alt": "Yeni Yıl Zen'siz Olmaz",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yeni-yil-zensiz-olmaz-son-gunler-mobile-1-21.12.26.jpg?v=3",
+          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz",
+          "title": ""
+        },
+        {
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/ayni-gun-kargo-mobile-yilbasi-21.12.26.jpg?v=3",
+          "alt": "Aynı Gün Kargo - Aralık",
           "title": ""
         },
         {
@@ -154,22 +158,19 @@
           "title": ""
         },
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/ayni-gun-kargo-guncel-mobile.jpg",
-          "alt": "Aynı Gün Kargo - Aralık",
-          "title": ""
-        },
-        {
           "src": "https://img-zenpirlanta.mncdn.com/anasayfa/lotus-tektas-30-11-2026-750x750_mobile_ana_banner.jpg",
           "alt": "Lotus Tektaş Pırlanta Yüzükler",
           "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
+      "campaignChanged": true,
+      "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %17, %7, %14, %8, %16, %13.",
+      "newCampaignTexts": [
+        "STAY TURKEY VISIT UNITED STATES YENİ YIL ZEN'SİZ OLMAZ Yeni Diamond Card'lı Olanlara İlk Online Alışverişte %5 İndirim!"
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %14, %8, %7, %19, %16.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -181,7 +182,7 @@
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
       "campaignTexts": [
-        "Muhteşem Yılbaşı Fırsatları!",
+        "--> MUHTEŞEM YILBAŞI FIRSATLARI Muhteşem Yılbaşı Fırsatları!",
         "Tasarım Pırlanta Kolye HEDİYE!",
         "Online Özel Ücretsiz ve Sigortalı Kargo Tüm Pırlanta Yüzükler Işıklı Yüzük Kutusunda!",
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
@@ -204,13 +205,14 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%11",
+        "%9",
         "%7",
+        "%8",
         "%6",
-        "%50",
         "%10",
-        "%56",
-        "%12"
+        "%12",
+        "%50",
+        "%56"
       ],
       "bannerImages": [
         {
@@ -219,7 +221,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-yibasi-firsatlari-mobile-03.12.26.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -244,22 +246,24 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg?v1",
+          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobilefiyatsiz-16.10.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobilefiyatsiz-16.10.26.jpg?v1",
+          "src": "https://img.bluediamond.com.tr/anasayfa/tasarim-pirlanta-kolye-hediye-mobile-01.10.2026.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
+      "campaignChanged": true,
+      "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %11, %7, %6, %50, %10, %56, %12.",
+      "newCampaignTexts": [
+        "--> MUHTEŞEM YILBAŞI FIRSATLARI Muhteşem Yılbaşı Fırsatları!"
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %9, %7, %8, %6, %10, %12, %50, %56.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -352,7 +356,7 @@
       "description": "Pırlanta modellerinde kaçırılmayacak fırsatlar! En şık pırlanta yüzük, kolye, küpe, bileklik modelleri hızlı teslimat ve indirimli fiyatlar ile D Diamond'da.",
       "h1": "Mücevher Dünyasının Uzman ve Yenilikçi Markası D Diamond",
       "campaignTexts": [
-        "Yukarı Çık Büyük Fırsat Günleri Tüm Pırlantalarda Net %50 İndirim!",
+        "Yukarı Çık KAÇIRILMAYACAK YILBAŞI FIRSATLARI Büyük Fırsat Günleri Tüm Pırlantalarda Net %50 İndirim!",
         "Pırlanta Kalp Kolye Hediye!",
         "Online Özel İlk Üyeliğe 500 TL İndirim Çeki Hediye!",
         "IŞIKLI YÜZÜK KUTUSU Bütün yüzük siparişleriniz online’a özel hediye paketi içerisinde, ışıklı yüzük kutusunda gönderilmektedir.",
@@ -370,6 +374,7 @@
       ],
       "percentCampaigns": [
         "%50",
+        "%10",
         "%100",
         "%8"
       ],
@@ -377,11 +382,6 @@
         {
           "src": "https://img-ddiamond.mncdn.com/anasayfa/son-90-g%C3%BCn%C3%BCn-en-d%C3%BCs%C3%BCk-fiyat%C4%B1-tektas-kampanya.jpg",
           "alt": "Tektaş Pırlanta Yüzük Özel Fiyatlarıyla!",
-          "title": ""
-        },
-        {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg",
-          "alt": "Aynı Gün Kargo Aralık",
           "title": ""
         },
         {
@@ -413,94 +413,45 @@
           "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-dd-esra-erol-banner-mobil-renklitaspirlantalar-baslayan-fiyatlarla.jpg",
           "alt": "Renkli Taş Pırlantalar",
           "title": ""
+        },
+        {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/kacirilmayacak-yilbasi-firsatlari-mobile-21.12.2026.jpg",
+          "alt": "(max-width:768px)",
+          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "campaignChanged": true,
+      "bannerChanged": true,
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "Yukarı Çık KAÇIRILMAYACAK YILBAŞI FIRSATLARI Büyük Fırsat Günleri Tüm Pırlantalarda Net %50 İndirim!"
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %10, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
-      "ok": true,
-      "error": "",
-      "title": "Ariş Pırlanta",
-      "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-      "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-      "campaignTexts": [
-        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
-        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
-        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
-        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
-        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
-        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir.",
-        "Abone Ol Ariş Pırlanta 1906'dan beri pırlanta ve mücevher dünyasında güvenilir adresiniz.",
-        "Yüzük Ölçümü Bilmiyorum?",
-        "© 2024 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
-      ],
-      "percentCampaigns": [
-        "%15",
-        "%5"
-      ],
-      "bannerImages": [
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-tektas.jpg",
-          "alt": "Pırlanta Yüzük",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kolye.jpg",
-          "alt": "Pırlanta Kolye",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kupe.jpg",
-          "alt": "Pırlanta Küpe",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-baget.jpg",
-          "alt": "Baget Pırlanta",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-bileklik.jpg",
-          "alt": "Pırlanta Bileklik",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-altin.jpg",
-          "alt": "Altın",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-alyans.jpg",
-          "alt": "Ariş Alyans",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-elmas.jpg",
-          "alt": "Elmas",
-          "title": ""
-        }
-      ],
+      "ok": false,
+      "error": "fetch failed",
+      "title": "",
+      "description": "",
+      "h1": "",
+      "campaignTexts": [],
+      "percentCampaigns": [],
+      "bannerImages": [],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "campaignChanged": true,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
-      "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
+      "strength": "Site taraması başarısız olduğu için güçlü yön tespit edilemedi.",
+      "weakness": "Teknik erişim veya bot koruması nedeniyle veri alınamadı."
     }
   ],
-  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %11, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
-  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
-  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>1 site taranamadı; bot koruması, erişim engeli veya geçici bağlantı problemi olabilir.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %9, %7); D Diamond (%50, %10, %100).",
+  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
