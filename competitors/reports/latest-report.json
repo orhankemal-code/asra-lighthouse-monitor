@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T13:52:17.810Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T13:36:16.876Z",
   "totalSites": 6,
   "changedSites": 4,
   "failedSites": 0,
@@ -114,11 +114,14 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
         "%8",
+        "%50",
+        "%17",
         "%7",
         "%14",
-        "%16"
+        "%16",
+        "%6",
+        "%26"
       ],
       "bannerImages": [
         {
@@ -164,10 +167,10 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": true,
+      "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %7, %14, %16.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %7, %14, %16, %6, %26.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -201,11 +204,12 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%5",
-        "%7",
-        "%12",
-        "%8",
         "%6",
+        "%5",
+        "%9",
+        "%12",
+        "%7",
+        "%8",
         "%50",
         "%10",
         "%56"
@@ -257,7 +261,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %7, %12, %8, %6, %50, %10, %56.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %9, %12, %7, %8, %50, %10, %56.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -269,6 +273,8 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Choker kolye, boynun tabanına oturan 35-40 cm'lik kısa kolyedir.",
+        "Devamını Oku 23.12.2026 Yüzük Daraltma ve Genişletme Nasıl Yapılır?",
         "Hangi Yüzükte Olmaz?",
         "Yüzük daraltma, halkanın alt kısmından küçük bir parça çıkarılarak yapılır; yüzük genişletme ise parça eklenerek ya da halka esnetilerek.",
         "Taşların halkayı tam çevrelediği tamtur modellerde ve bazı desenli yüzüklerde ölçü genelde değiştirilemez.",
@@ -286,9 +292,7 @@
         "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler.",
         "Devamını Oku 30.11.2026 Erkek Altın Kolye Nasıl Seçilir?",
         "Zincir Modelleri, Uzunluk ve Uçlar Erkek altın kolye; ayar, zincir modeli, uzunluk, kalınlık ve uç olmak üzere beş ölçüte bakılarak seçilir.",
-        "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir.",
-        "Devamını Oku 27.11.2026 Markiz Kesim Yüzük Nedir?",
-        "Anlamı, Avantajları ve Modelleri Markiz kesim yüzük, iki ucu sivri ve ortası geniş, mekik biçimli markiz kesim taş taşıyan yüzüktür."
+        "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -334,10 +338,13 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "Choker kolye, boynun tabanına oturan 35-40 cm'lik kısa kolyedir.",
+        "Devamını Oku 23.12.2026 Yüzük Daraltma ve Genişletme Nasıl Yapılır?"
+      ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -368,7 +375,6 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%11",
         "%100",
         "%8"
       ],
@@ -419,7 +425,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %11, %100, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -490,25 +496,16 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
-      "bannerChanged": true,
-      "pageChanged": true,
-      "newCampaignTexts": [
-        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
-        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
-        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
-        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
-        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
-        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir."
-      ],
+      "campaignChanged": false,
+      "bannerChanged": false,
+      "pageChanged": false,
+      "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
   "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Zen Pırlanta, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %7, %12); D Diamond (%50, %11, %100); Ariş Pırlanta (%15, %5).",
+  "actionOne": "Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %9); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
