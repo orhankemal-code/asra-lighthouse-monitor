@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T13:36:16.876Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T13:41:57.205Z",
   "totalSites": 6,
-  "changedSites": 4,
+  "changedSites": 2,
   "failedSites": 0,
   "sites": [
     {
@@ -116,12 +116,7 @@
         "%10",
         "%8",
         "%50",
-        "%17",
-        "%7",
-        "%14",
-        "%16",
-        "%6",
-        "%26"
+        "%14"
       ],
       "bannerImages": [
         {
@@ -170,7 +165,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %7, %14, %16, %6, %26.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %14.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -204,15 +199,15 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%6",
         "%5",
-        "%9",
-        "%12",
-        "%7",
         "%8",
+        "%7",
+        "%55",
         "%50",
         "%10",
-        "%56"
+        "%12",
+        "%6",
+        "%14"
       ],
       "bannerImages": [
         {
@@ -221,17 +216,12 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/ayni-gun-kargo-mobile-18.12.26.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/hizli-kargo-mobile-24.12.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/su-yolu-kampanyasi-desk-08.12.2026.jpg",
-          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
-          "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/su-yolu-kampanyasi-mobile-08.12.2026.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/su-yolu-kmp-mobile-24.12.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -254,14 +244,19 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/tasarim-pirlanta-kolye-hediye-mobile-01.10.2026.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/hediye-ceki-blue-diamond-mobile-19.09.26.jpg?v1",
+          "alt": "Blue Diamond",
+          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %9, %12, %7, %8, %50, %10, %56.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %8, %7, %55, %50, %10, %12, %6, %14.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -338,13 +333,10 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
+      "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
-      "newCampaignTexts": [
-        "Choker kolye, boynun tabanına oturan 35-40 cm'lik kısa kolyedir.",
-        "Devamını Oku 23.12.2026 Yüzük Daraltma ve Genişletme Nasıl Yapılır?"
-      ],
+      "pageChanged": false,
+      "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -423,7 +415,7 @@
       "hasPrevious": true,
       "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -504,8 +496,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %9); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Blue Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %8, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
