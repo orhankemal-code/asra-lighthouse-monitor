@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T13:41:57.205Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T13:34:07.515Z",
   "totalSites": 6,
-  "changedSites": 2,
+  "changedSites": 4,
   "failedSites": 0,
   "sites": [
     {
@@ -114,9 +114,11 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
         "%50",
-        "%14"
+        "%8",
+        "%14",
+        "%17",
+        "%7"
       ],
       "bannerImages": [
         {
@@ -165,7 +167,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %14.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %14, %17, %7.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -181,7 +183,7 @@
         "Tasarım Pırlanta Kolye HEDİYE!",
         "Online Özel Ücretsiz ve Sigortalı Kargo Tüm Pırlanta Yüzükler Işıklı Yüzük Kutusunda!",
         "Online Özel 14 Gün Kayıpsız İade Hologramlı Mücevher Sertifikası Online Özel İlk Üyeliğe 2.500TL Hediye Çeki Göz Kamaştıran Özel Hediye Kutusu!",
-        "İlk 6 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!",
+        "İlk 3 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!",
         "ÜYE OL Hızlıca üye olarak ilk siparişinize özel 2.500 TL indirim çekine sahip olabilirsiniz.",
         "Sade, şık ve anlam yüklü bir yüzük.",
         "Tüm siparişleriniz özel taşıma sigortası ve şık hediye seti ilebirlikte tarafınıza ulaştırılır.",
@@ -200,14 +202,14 @@
       ],
       "percentCampaigns": [
         "%5",
-        "%8",
-        "%7",
-        "%55",
-        "%50",
-        "%10",
-        "%12",
         "%6",
-        "%14"
+        "%12",
+        "%7",
+        "%8",
+        "%50",
+        "%62",
+        "%14",
+        "%10"
       ],
       "bannerImages": [
         {
@@ -231,11 +233,6 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobile-15.10.26.jpg",
-          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
-          "title": ""
-        },
-        {
           "src": "https://img.bluediamond.com.tr/anasayfa/muhtesem-tektaslar-mobilefiyatsiz-16.10.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
@@ -249,14 +246,21 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/hediye-ceki-blue-diamond-mobile-19.09.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/erkek-mobile-20.09.26.jpg?v1",
+          "alt": "Blue Diamond",
+          "title": ""
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %8, %7, %55, %50, %10, %12, %6, %14.",
+      "newCampaignTexts": [
+        "İlk 3 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!"
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %12, %7, %8, %50, %62, %14, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -268,6 +272,7 @@
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
       "campaignTexts": [
+        "Devamını Oku 25.12.2026 Choker Kolye Nedir?",
         "Choker kolye, boynun tabanına oturan 35-40 cm'lik kısa kolyedir.",
         "Devamını Oku 23.12.2026 Yüzük Daraltma ve Genişletme Nasıl Yapılır?",
         "Hangi Yüzükte Olmaz?",
@@ -284,10 +289,7 @@
         "Göz alıcı bir parlaklık isteniyorsa pırlanta yüzük, nostaljik ve sakin bir ışıltı isteniyorsa elmas yüzük seçilir.",
         "Devamını Oku 02.12.2026 Damla Kesim Tektaş Yüzük Seçme Rehberi: Oran, Montür ve Takma Yönü Damla kesim tektaş yüzük üç ölçüte bakılarak seçilir: taşın boy/en oranı, sivri ucu koruyan montür ve yüzüğün takma yönü.",
         "Damla kesimde tercih edilen boy/en oranı 1,50 ile 1,75 arasındadır, sivri uç V tırnak ya da çerçeve montürle korunur ve damla tektaş yüzük geleneksel olarak sivri ucu parmak ucuna bakacak şekilde takılır.",
-        "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler.",
-        "Devamını Oku 30.11.2026 Erkek Altın Kolye Nasıl Seçilir?",
-        "Zincir Modelleri, Uzunluk ve Uçlar Erkek altın kolye; ayar, zincir modeli, uzunluk, kalınlık ve uç olmak üzere beş ölçüte bakılarak seçilir.",
-        "Kolyeye uç takılacaksa forse veya kutu gibi sade bir zincir, zincir tek başına takılacaksa gurmet, figaro veya halat gibi belirgin bir zincir modeli tercih edilir."
+        "Bu üç ölçüt, damla kesim tektaş yüzüğün hem görünümünü hem de dayanıklılığını belirler."
       ],
       "percentCampaigns": [],
       "bannerImages": [
@@ -333,10 +335,12 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": false,
+      "campaignChanged": true,
       "bannerChanged": false,
-      "pageChanged": false,
-      "newCampaignTexts": [],
+      "pageChanged": true,
+      "newCampaignTexts": [
+        "Devamını Oku 25.12.2026 Choker Kolye Nedir?"
+      ],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -387,11 +391,6 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/750x750-banner-mobil-kampanya-g%C3%BCncel-dd-esra-erol.jpg",
-          "alt": "Tektaş Pırlanta Yüzük Özel Fiyatlarıyla!",
-          "title": ""
-        },
-        {
           "src": "https://img-ddiamond.mncdn.com/anasayfa/pirlanta-kalp-kolye-hediye-mobile.jpg",
           "alt": "Pırlantalı Kalp Kolye Hediye",
           "title": ""
@@ -410,12 +409,17 @@
           "src": "https://img-ddiamond.mncdn.com/anasayfa/kacirilmayacak-yilbasi-firsatlari-mobile-21.12.2026.jpg",
           "alt": "(max-width:768px)",
           "title": ""
+        },
+        {
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/ayni-gun-kargo-mobile-24.12.26.jpg",
+          "alt": "(max-width:768px)",
+          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -496,8 +500,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 2 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Blue Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%5, %8, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %12); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
