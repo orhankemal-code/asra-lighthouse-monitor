@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T13:34:07.515Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T12:51:59.067Z",
   "totalSites": 6,
-  "changedSites": 4,
+  "changedSites": 3,
   "failedSites": 0,
   "sites": [
     {
@@ -114,11 +114,12 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%50",
         "%8",
         "%14",
+        "%50",
+        "%7",
         "%17",
-        "%7"
+        "%16"
       ],
       "bannerImages": [
         {
@@ -167,7 +168,7 @@
       "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %14, %17, %7.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %14, %50, %7, %17, %16.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -201,13 +202,13 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%5",
-        "%6",
-        "%12",
-        "%7",
         "%8",
+        "%5",
+        "%7",
+        "%11",
         "%50",
-        "%62",
+        "%15",
+        "%12",
         "%14",
         "%10"
       ],
@@ -254,13 +255,11 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
-      "bannerChanged": true,
+      "campaignChanged": false,
+      "bannerChanged": false,
       "pageChanged": true,
-      "newCampaignTexts": [
-        "İlk 3 Ay Ücretsiz Ölçü Değişimi Hakkı Muhteşem Yılbaşı Fırsatları!"
-      ],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %12, %7, %8, %50, %62, %14, %10.",
+      "newCampaignTexts": [],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %8, %5, %7, %11, %50, %15, %12, %14, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -335,12 +334,10 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
+      "campaignChanged": false,
       "bannerChanged": false,
-      "pageChanged": true,
-      "newCampaignTexts": [
-        "Devamını Oku 25.12.2026 Choker Kolye Nedir?"
-      ],
+      "pageChanged": false,
+      "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
@@ -371,6 +368,7 @@
       ],
       "percentCampaigns": [
         "%50",
+        "%10",
         "%100",
         "%8"
       ],
@@ -418,10 +416,10 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": true,
+      "bannerChanged": false,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %10, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -500,8 +498,8 @@
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %12); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
-  "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
+  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%8, %5, %7); D Diamond (%50, %10, %100); Ariş Pırlanta (%15, %5).",
+  "actionTwo": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli.",
+  "actionThree": "Rakip banner metinleri günlük izlenerek benzer dönemsel kampanyalara hızlı karşılık verilmeli."
 }
