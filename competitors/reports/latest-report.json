@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T16:23:02.286Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T14:54:41.717Z",
   "totalSites": 6,
-  "changedSites": 3,
-  "failedSites": 0,
+  "changedSites": 4,
+  "failedSites": 1,
   "sites": [
     {
       "name": "Asra Pırlanta",
@@ -115,16 +115,14 @@
         "%5",
         "%10",
         "%8",
-        "%50",
-        "%17",
-        "%7",
         "%14",
-        "%11"
+        "%50",
+        "%21"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yeni-yil-zensiz-olmaz-son-gunler-mobile-1-21.12.26.jpg?v=3",
-          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/son-3-gun-mobile-28.12.26.jpg?v=3",
+          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Son 3 Gün",
           "title": ""
         },
         {
@@ -165,10 +163,10 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %50, %17, %7, %14, %11.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %14, %50, %21.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -204,11 +202,10 @@
       "percentCampaigns": [
         "%6",
         "%5",
-        "%15",
         "%11",
         "%12",
         "%8",
-        "%7",
+        "%55",
         "%50",
         "%14",
         "%10"
@@ -217,6 +214,11 @@
         {
           "src": "https://img.bluediamond.com.tr/img/yenilogo.png",
           "alt": "Blue Diamond",
+          "title": ""
+        },
+        {
+          "src": "https://img.bluediamond.com.tr/anasayfa/son-3-gun-29.12.2026-mobile.jpg",
+          "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
         {
@@ -248,19 +250,14 @@
           "src": "https://img.bluediamond.com.tr/anasayfa/hediye-ceki-blue-diamond-mobile-19.09.26.jpg?v1",
           "alt": "Blue Diamond",
           "title": ""
-        },
-        {
-          "src": "https://img.bluediamond.com.tr/anasayfa/erkek-mobile-20.09.26.jpg?v1",
-          "alt": "Blue Diamond",
-          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
+      "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %15, %11, %12, %8, %7, %50, %14, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %11, %12, %8, %55, %50, %14, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -336,8 +333,8 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": true,
-      "pageChanged": true,
+      "bannerChanged": false,
+      "pageChanged": false,
       "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -369,6 +366,7 @@
       ],
       "percentCampaigns": [
         "%50",
+        "%9",
         "%100",
         "%8"
       ],
@@ -404,7 +402,7 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/kacirilmayacak-yilbasi-firsatlari-mobile-21.12.2026.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/son-3-gun-mobile-28.12.2026.jpg",
           "alt": "(max-width:768px)",
           "title": ""
         },
@@ -416,90 +414,34 @@
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %9, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
-      "ok": true,
-      "error": "",
-      "title": "Ariş Pırlanta",
-      "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-      "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-      "campaignTexts": [
-        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
-        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
-        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
-        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
-        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
-        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir.",
-        "Abone Ol Ariş Pırlanta 1906'dan beri pırlanta ve mücevher dünyasında güvenilir adresiniz.",
-        "Yüzük Ölçümü Bilmiyorum?",
-        "© 2026 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
-      ],
-      "percentCampaigns": [
-        "%15",
-        "%5"
-      ],
-      "bannerImages": [
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-tektas.jpg",
-          "alt": "Pırlanta Yüzük",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kolye.jpg",
-          "alt": "Pırlanta Kolye",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kupe.jpg",
-          "alt": "Pırlanta Küpe",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-baget.jpg",
-          "alt": "Baget Pırlanta",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-bileklik.jpg",
-          "alt": "Pırlanta Bileklik",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-altin.jpg",
-          "alt": "Altın",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-alyans.jpg",
-          "alt": "Ariş Alyans",
-          "title": ""
-        },
-        {
-          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-elmas.jpg",
-          "alt": "Elmas",
-          "title": ""
-        }
-      ],
+      "ok": false,
+      "error": "fetch failed",
+      "title": "",
+      "description": "",
+      "h1": "",
+      "campaignTexts": [],
+      "percentCampaigns": [],
+      "bannerImages": [],
       "hasPrevious": true,
-      "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "campaignChanged": true,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
-      "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
+      "strength": "Site taraması başarısız olduğu için güçlü yön tespit edilemedi.",
+      "weakness": "Teknik erişim veya bot koruması nedeniyle veri alınamadı."
     }
   ],
-  "aiComment": "Bugün 3 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Lizay Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %15); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>1 site taranamadı; bot koruması, erişim engeli veya geçici bağlantı problemi olabilir.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %11); D Diamond (%50, %9, %100).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
