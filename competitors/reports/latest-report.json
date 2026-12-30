@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T14:54:41.717Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T14:06:46.737Z",
   "totalSites": 6,
   "changedSites": 4,
-  "failedSites": 1,
+  "failedSites": 0,
   "sites": [
     {
       "name": "Asra Pırlanta",
@@ -114,15 +114,16 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
-        "%14",
         "%50",
-        "%21"
+        "%7",
+        "%17",
+        "%14",
+        "%8"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/son-3-gun-mobile-28.12.26.jpg?v=3",
-          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Son 3 Gün",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg?v=3",
+          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Yarın Son Gün",
           "title": ""
         },
         {
@@ -166,7 +167,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %8, %14, %50, %21.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %17, %14, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -200,14 +201,15 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%6",
-        "%5",
-        "%11",
-        "%12",
-        "%8",
-        "%55",
         "%50",
+        "%5",
+        "%6",
+        "%11",
+        "%7",
+        "%55",
+        "%8",
         "%14",
+        "%12",
         "%10"
       ],
       "bannerImages": [
@@ -217,7 +219,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/son-3-gun-29.12.2026-mobile.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/yarin-son-gun-mobile-30.12.2026.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -257,7 +259,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %6, %5, %11, %12, %8, %55, %50, %14, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %5, %6, %11, %7, %55, %8, %14, %12, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -366,7 +368,6 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%9",
         "%100",
         "%8"
       ],
@@ -402,7 +403,7 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/son-3-gun-mobile-28.12.2026.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg",
           "alt": "(max-width:768px)",
           "title": ""
         },
@@ -417,31 +418,96 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %9, %100, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %100, %8.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
-      "ok": false,
-      "error": "fetch failed",
-      "title": "",
-      "description": "",
-      "h1": "",
-      "campaignTexts": [],
-      "percentCampaigns": [],
-      "bannerImages": [],
+      "ok": true,
+      "error": "",
+      "title": "Ariş Pırlanta",
+      "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+      "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+      "campaignTexts": [
+        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
+        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
+        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
+        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
+        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
+        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
+        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir.",
+        "Abone Ol Ariş Pırlanta 1906'dan beri pırlanta ve mücevher dünyasında güvenilir adresiniz.",
+        "Yüzük Ölçümü Bilmiyorum?",
+        "© 2026 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
+      ],
+      "percentCampaigns": [
+        "%15",
+        "%5"
+      ],
+      "bannerImages": [
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-tektas.jpg",
+          "alt": "Pırlanta Yüzük",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kolye.jpg",
+          "alt": "Pırlanta Kolye",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kupe.jpg",
+          "alt": "Pırlanta Küpe",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-baget.jpg",
+          "alt": "Baget Pırlanta",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-bileklik.jpg",
+          "alt": "Pırlanta Bileklik",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-altin.jpg",
+          "alt": "Altın",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-alyans.jpg",
+          "alt": "Ariş Alyans",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-elmas.jpg",
+          "alt": "Elmas",
+          "title": ""
+        }
+      ],
       "hasPrevious": true,
       "campaignChanged": true,
       "bannerChanged": true,
       "pageChanged": true,
-      "newCampaignTexts": [],
-      "strength": "Site taraması başarısız olduğu için güçlü yön tespit edilemedi.",
-      "weakness": "Teknik erişim veya bot koruması nedeniyle veri alınamadı."
+      "newCampaignTexts": [
+        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
+        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
+        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
+        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
+        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
+        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
+        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir."
+      ],
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
+      "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
-  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>1 site taranamadı; bot koruması, erişim engeli veya geçici bağlantı problemi olabilir.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
+  "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
   "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %8); Blue Diamond (%6, %5, %11); D Diamond (%50, %9, %100).",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%50, %5, %6); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
