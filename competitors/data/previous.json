@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T14:54:41.598Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T14:06:46.564Z",
   "results": [
     {
       "name": "Asra Pırlanta",
       "url": "https://www.asrapirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-29T14:54:23.513Z",
+      "scannedAt": "2026-12-30T14:06:39.429Z",
       "title": "Asra | Zarif Pırlanta ve Altın Takı Koleksiyonları",
       "description": "Asra’da modern ve zamansız pırlanta ile altın takı koleksiyonlarını inceleyin. Özgün tasarımlar ve güvenli alışveriş avantajları sizi bekliyor.",
       "h1": "Asra Pırlanta | Eşsiz Pırlanta Modelleri ve Özel Fiyatlar",
@@ -78,7 +78,7 @@
       "name": "Zen Pırlanta",
       "url": "https://www.zenpirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-29T14:54:25.147Z",
+      "scannedAt": "2026-12-30T14:06:40.315Z",
       "title": "ZEN Pırlanta - Yeni Sezon Pırlanta Modelleri Online Mağazada!",
       "description": "En yeni pırlanta modellerini, yeni sezon pırlanta mücevher kataloglarımızı görüntüleyin! ZEN Pırlanta online mağazasını ziyaret edin!",
       "h1": "ZEN Pırlanta",
@@ -107,15 +107,16 @@
       "percentCampaigns": [
         "%5",
         "%10",
-        "%8",
-        "%14",
         "%50",
-        "%21"
+        "%7",
+        "%17",
+        "%14",
+        "%8"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/son-3-gun-mobile-28.12.26.jpg?v=3",
-          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Son 3 Gün",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg?v=3",
+          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Yarın Son Gün",
           "title": ""
         },
         {
@@ -155,14 +156,14 @@
         }
       ],
       "campaignHash": "8994a1e1ce53437c79a2c63741039dd48421d2ec44c31874d032620e9b878159",
-      "bannerHash": "331907e24ce1aa6ccd75f296a817ed852787acc0753c8045735046d27a9d6f2c",
-      "pageHash": "3f281bc9f417fcebba0330c1e27121fe9db0b67e702afa2c12dc18cbad0758df"
+      "bannerHash": "8ebcc4171ba2018e90184be7a0b3e531465ccaac6e1988f43f2cda1143522632",
+      "pageHash": "fe3559124a0004a26eaa88f33cd3a5e106ecbb64f52aa56d59039ee308a927eb"
     },
     {
       "name": "Blue Diamond",
       "url": "https://www.bluediamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-29T14:54:26.560Z",
+      "scannedAt": "2026-12-30T14:06:41.319Z",
       "title": "Blue Diamond - Yeni Sezon Pırlanta Modelleri Bluediamond'da!",
       "description": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
       "h1": "Blue Diamond Işıltısı Her Kadının Hakkı",
@@ -189,14 +190,15 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%6",
-        "%5",
-        "%11",
-        "%12",
-        "%8",
-        "%55",
         "%50",
+        "%5",
+        "%6",
+        "%11",
+        "%7",
+        "%55",
+        "%8",
         "%14",
+        "%12",
         "%10"
       ],
       "bannerImages": [
@@ -206,7 +208,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/son-3-gun-29.12.2026-mobile.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/yarin-son-gun-mobile-30.12.2026.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -242,14 +244,14 @@
         }
       ],
       "campaignHash": "b72e5426ca9eafff498c8c13d1bf038f06731008101457586dbf34d3a58e06da",
-      "bannerHash": "9b355c659d83e2dca6ff8765cc07272592fd0342b08c3d055136c38140ac1ab0",
-      "pageHash": "4353b9e11eb7fbbe9f5969bc3fbbe084b4b8bafdfedbe19e88e776d3266c13aa"
+      "bannerHash": "5b81b3e2a3ea2a9948c39683dad54d04c603e54caebbab44d567a1422dda7a24",
+      "pageHash": "fa032989bdf72bec21b51833ff6f1c4bebeb90fe79bd8f09458871fcff73a277"
     },
     {
       "name": "Lizay Pırlanta",
       "url": "https://www.lizaypirlanta.com",
       "ok": true,
-      "scannedAt": "2026-12-29T14:54:28.459Z",
+      "scannedAt": "2026-12-30T14:06:42.761Z",
       "title": "Pırlanta ve Altın Mücevherat Modelleri ve Fiyatları | Lizay Pırlanta",
       "description": "Lizay Pırlanta online mağazasında pırlanta ve altın modellerini keşfet. Güvenli alışveriş ve taksit imkanlarıyla hemen al!",
       "h1": "",
@@ -324,7 +326,7 @@
       "name": "D Diamond",
       "url": "https://www.ddiamond.com.tr",
       "ok": true,
-      "scannedAt": "2026-12-29T14:54:29.391Z",
+      "scannedAt": "2026-12-30T14:06:43.499Z",
       "title": "D Diamond - Kıymetini Bilenlere!",
       "description": "Pırlanta modellerinde kaçırılmayacak fırsatlar! En şık pırlanta yüzük, kolye, küpe, bileklik modelleri hızlı teslimat ve indirimli fiyatlar ile D Diamond'da.",
       "h1": "Mücevher Dünyasının Uzman ve Yenilikçi Markası D Diamond",
@@ -347,7 +349,6 @@
       ],
       "percentCampaigns": [
         "%50",
-        "%9",
         "%100",
         "%8"
       ],
@@ -383,7 +384,7 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/son-3-gun-mobile-28.12.2026.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg",
           "alt": "(max-width:768px)",
           "title": ""
         },
@@ -394,24 +395,79 @@
         }
       ],
       "campaignHash": "3e49864decb17a94d2b5a3f667cdf30a0e845cd7543fcee7c99f7827f5fdb858",
-      "bannerHash": "599d1fd1a1b1b3772a34e6cb9fcb197992fecf31bebd919129532313c35f6713",
-      "pageHash": "eca4ecd609d72e0aa7c401ace044b646b12569f99b655c564f2c95d0dd6dd10c"
+      "bannerHash": "bc12533e75272a2798ab2a92faee0d1bd599438a20217a67046326371d02da2d",
+      "pageHash": "7ad59ba5039ebe7855b0e1eb58f82794ca04dd706ed565d2160b7ec37e44b391"
     },
     {
       "name": "Ariş Pırlanta",
       "url": "https://www.arispirlanta.com",
-      "ok": false,
-      "scannedAt": "2026-12-29T14:54:31.159Z",
-      "error": "fetch failed",
-      "title": "",
-      "description": "",
-      "h1": "",
-      "campaignTexts": [],
-      "percentCampaigns": [],
-      "bannerImages": [],
-      "campaignHash": "",
-      "bannerHash": "",
-      "pageHash": ""
+      "ok": true,
+      "scannedAt": "2026-12-30T14:06:44.844Z",
+      "title": "Ariş Pırlanta",
+      "description": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+      "h1": "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+      "campaignTexts": [
+        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
+        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
+        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
+        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
+        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
+        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
+        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
+        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir.",
+        "Abone Ol Ariş Pırlanta 1906'dan beri pırlanta ve mücevher dünyasında güvenilir adresiniz.",
+        "Yüzük Ölçümü Bilmiyorum?",
+        "© 2026 Ariş Pırlanta YASAL UYARI: Sitemizde bulunan tüm ürün, içerik ve görsellerin hakları Ariş Pırlanta Sanatı'na aittir."
+      ],
+      "percentCampaigns": [
+        "%15",
+        "%5"
+      ],
+      "bannerImages": [
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-tektas.jpg",
+          "alt": "Pırlanta Yüzük",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kolye.jpg",
+          "alt": "Pırlanta Kolye",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-kupe.jpg",
+          "alt": "Pırlanta Küpe",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-baget.jpg",
+          "alt": "Baget Pırlanta",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-bileklik.jpg",
+          "alt": "Pırlanta Bileklik",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-altin.jpg",
+          "alt": "Altın",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-alyans.jpg",
+          "alt": "Ariş Alyans",
+          "title": ""
+        },
+        {
+          "src": "https://www.arispirlanta.com/image/data/kategori-bannerlar/aris-elmas.jpg",
+          "alt": "Elmas",
+          "title": ""
+        }
+      ],
+      "campaignHash": "9141d58db0fa5932dae0c61051f64bdb1a75d43faffe7fa53f28b85bc4a7b5a8",
+      "bannerHash": "d3d6298dbb34a04776f7d5af101675d7f3b835087d746cb7bad857193af406bb",
+      "pageHash": "e4c609eed84e1fd0d6cc673444f4a29ccc56f112d30d667304c62c3b913250e7"
     }
   ]
 }

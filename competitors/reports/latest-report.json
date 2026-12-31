@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T14:06:46.737Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T14:20:51.833Z",
   "totalSites": 6,
   "changedSites": 4,
   "failedSites": 0,
@@ -115,15 +115,15 @@
         "%5",
         "%10",
         "%50",
-        "%7",
-        "%17",
+        "%8",
         "%14",
-        "%8"
+        "%21",
+        "%11"
       ],
       "bannerImages": [
         {
-          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg?v=3",
-          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Yarın Son Gün",
+          "src": "https://img-zenpirlanta.mncdn.com/anasayfa/son-gun-mobile-30.12.26.jpg?v=3",
+          "alt": "Yeni Yıl Hediyesi Zen'siz Olmaz Son Gün",
           "title": ""
         },
         {
@@ -167,7 +167,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %7, %17, %14, %8.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %10, %50, %8, %14, %21, %11.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -201,12 +201,10 @@
         "Işıltılı görünümü ile dikkat çeken pırlanta kolye, aşkın en saf halidir."
       ],
       "percentCampaigns": [
-        "%50",
         "%5",
         "%6",
-        "%11",
         "%7",
-        "%55",
+        "%50",
         "%8",
         "%14",
         "%12",
@@ -219,7 +217,7 @@
           "title": ""
         },
         {
-          "src": "https://img.bluediamond.com.tr/anasayfa/yarin-son-gun-mobile-30.12.2026.jpg",
+          "src": "https://img.bluediamond.com.tr/anasayfa/son-gun-mobile-31.12.26.jpg",
           "alt": "Pırlanta mücevher alışverişinizde ilk üyeliğe özel 2.500 TL hediye indirim çeki! Yüzük, kolye, küpe, bileklik, pırlanta da Blue Diamond ayrıcalığını keşfedin.",
           "title": ""
         },
@@ -259,7 +257,7 @@
       "bannerChanged": true,
       "pageChanged": true,
       "newCampaignTexts": [],
-      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %50, %5, %6, %11, %7, %55, %8, %14, %12, %10.",
+      "strength": "İndirim oranı mesajlarını görünür kullanıyor: %5, %6, %7, %50, %8, %14, %12, %10.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
     },
     {
@@ -298,11 +296,6 @@
           "title": ""
         },
         {
-          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/1520x575-3-tr-119.jpg?282",
-          "alt": "Banner",
-          "title": ""
-        },
-        {
           "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/282/yk-1520x575-a-tr-117.jpg?282",
           "alt": "Aralık 2026 - Yeni Yıl Altın",
           "title": ""
@@ -331,12 +324,17 @@
           "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/512/450x600-safir-tr-16.jpg?512",
           "alt": "safir",
           "title": ""
+        },
+        {
+          "src": "https://cdn.lizaypirlanta.com/data/banner/_/Data/BlockUploadData/slider/img1/512/450x600-zumrut-tr-17.jpg?512",
+          "alt": "Banner",
+          "title": ""
         }
       ],
       "hasPrevious": true,
       "campaignChanged": false,
-      "bannerChanged": false,
-      "pageChanged": false,
+      "bannerChanged": true,
+      "pageChanged": true,
       "newCampaignTexts": [],
       "strength": "Kampanya mesajı Asra'ya göre daha fazla görünür durumda.",
       "weakness": "Ana sayfada kampanya mesajı daha net verilebilir."
@@ -403,7 +401,7 @@
           "title": ""
         },
         {
-          "src": "https://img-ddiamond.mncdn.com/anasayfa/yarin-son-gun-mobile-29.12.26.jpg",
+          "src": "https://img-ddiamond.mncdn.com/anasayfa/son-gun-mobile-30.12.2026.jpg",
           "alt": "(max-width:768px)",
           "title": ""
         },
@@ -489,25 +487,16 @@
         }
       ],
       "hasPrevious": true,
-      "campaignChanged": true,
-      "bannerChanged": true,
-      "pageChanged": true,
-      "newCampaignTexts": [
-        "Tektaş yüzük, alyans, bileklik, kolye, küpe, altın ve pırlanta modellerinde indirimli fiyatlar; sigortalı ve ücretsiz kargo ile Ariş Pırlanta'da.",
-        "Giriş Yapın Özel fırsatları kaçırmayın Giriş Yap Kayıt Ol Aranıyor...",
-        "Müşteri memnuniyeti odaklı hizmet anlayışımızla, her detayı düşünüyoruz Sigortalı Kargo Siparişiniz Teslimatı tarafınıza yapılana kadar Ariş Pırlanta sorumluluğundadır.",
-        "Kendi Tektaşını Tasarla bölümünden, size özel tektaşınızı tasarlayabilir beğendiğiniz sertifikalı taşı seçebilirsiniz.",
-        "Ücretsiz Bakım Ariş Pırlanta'dan satın almış olduğunuz mücevherlerinizin bakımını ücretsiz yaptırabilirsiniz.",
-        "Ölçü Değişimi Online sitemizden aldığınız yüzüklerde ilk 6 ay içinde yüzük ölçü değişimi yaptırabilirsiniz.",
-        "İlk Alışverişe %5 Tüm indirimlere ek ilk alışverişe özel %5 indirim fırsatı!",
-        "ARİŞ Sertifikası Tüm pırlantalı altın ürünlerimiz özel Ariş Pırlanta sertifikası ile gönderilmektedir."
-      ],
+      "campaignChanged": false,
+      "bannerChanged": false,
+      "pageChanged": false,
+      "newCampaignTexts": [],
       "strength": "İndirim oranı mesajlarını görünür kullanıyor: %15, %5.",
       "weakness": "Asra'ya göre kampanya metni daha az görünür durumda."
     }
   ],
   "aiComment": "Bugün 4 sitede kampanya, banner veya önemli sayfa değişikliği tespit edildi.<br>Kampanya mesajı en yoğun görünen site: Zen Pırlanta.<br>Asra tarafında ana banner, sepette avantaj ve indirim mesajı rakiplerle günlük olarak karşılaştırılmalı.",
-  "actionOne": "Zen Pırlanta, Blue Diamond, D Diamond, Ariş Pırlanta tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
-  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%50, %5, %6); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
+  "actionOne": "Zen Pırlanta, Blue Diamond, Lizay Pırlanta, D Diamond tarafında değişiklik var; ana banner ve kampanya metinleri kontrol edilmeli.",
+  "actionTwo": "Rakiplerde indirim oranı vurgusu var: Zen Pırlanta (%5, %10, %50); Blue Diamond (%5, %6, %7); D Diamond (%50, %100, %8); Ariş Pırlanta (%15, %5).",
   "actionThree": "Asra ana sayfasında kampanya mesajı ilk ekranda net, kısa ve güçlü görünmeli."
 }
